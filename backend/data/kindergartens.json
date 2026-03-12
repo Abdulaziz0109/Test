@@ -1,0 +1,670 @@
+{
+  "kindergartens": [
+    {
+      "id": 1,
+      "name": "1-sonli DMTT",
+      "address": "Samarqand sh., 1-hudud",
+      "lat": 39.76174927,
+      "lon": 66.95456665,
+      "rating": 4.8,
+      "phone": "+998662340001",
+      "clubs": [
+        "Ingliz tili",
+        "Raqs",
+        "Shaxmat"
+      ],
+      "groups": [
+        {
+          "name": "Ingliz tili",
+          "cap": 25,
+          "count": 22
+        },
+        {
+          "name": "Raqs",
+          "cap": 25,
+          "count": 15
+        }
+      ],
+      "mahalla": "1-hudud, Temiryo'lchilar mahallasi",
+      "landmark": "Oloy bozori yaqinida"
+    },
+    {
+      "id": 2,
+      "name": "2-sonli DMTT",
+      "address": "Samarqand sh., 2-hudud",
+      "lat": 39.76038361,
+      "lon": 67.26345062,
+      "rating": 4.5,
+      "phone": "+998662340002",
+      "clubs": [
+        "Rus tili",
+        "Gimnastika"
+      ],
+      "groups": [
+        {
+          "name": "Rus tili",
+          "cap": 20,
+          "count": 18
+        }
+      ],
+      "mahalla": "2-hudud, Amir Temur mahallasi",
+      "landmark": "Pedagogika instituti yaqinida"
+    },
+    {
+      "id": 3,
+      "name": "3-sonli DMTT",
+      "address": "Samarqand sh., 3-hudud",
+      "lat": 39.76484299,
+      "lon": 67.26593018,
+      "rating": 4.7,
+      "phone": "+998662340003",
+      "clubs": [
+        "Mental arifmetika",
+        "Musiqa"
+      ],
+      "groups": [
+        {
+          "name": "Mental arifmetika",
+          "cap": 30,
+          "count": 28
+        }
+      ],
+      "mahalla": "3-hudud, Bog'ishamol mahallasi",
+      "landmark": "Istirohat bog'i yonida"
+    },
+    {
+      "id": 5,
+      "name": "5-sonli DMTT",
+      "address": "Samarqand sh., 5-hudud",
+      "lat": 39.75106812,
+      "lon": 67.27368164,
+      "rating": 4.6,
+      "phone": "+998662340005",
+      "clubs": [
+        "Robototexnika",
+        "Ingliz tili"
+      ],
+      "groups": [
+        {
+          "name": "Robototexnika",
+          "cap": 25,
+          "count": 20
+        }
+      ],
+      "mahalla": "5-hudud, Lolazor mahallasi",
+      "landmark": "Oloy bozori yaqinida"
+    },
+    {
+      "id": 6,
+      "name": "6-sonli DMTT",
+      "address": "Samarqand sh., 6-hudud",
+      "lat": 39.75558472,
+      "lon": 67.26769257,
+      "rating": 4.4,
+      "phone": "+998662340006",
+      "clubs": [
+        "Sport",
+        "Rasm"
+      ],
+      "groups": [
+        {
+          "name": "Sport",
+          "cap": 20,
+          "count": 12
+        }
+      ],
+      "mahalla": "6-hudud, Sarboz mahallasi",
+      "landmark": "Pedagogika instituti yaqinida"
+    },
+    {
+      "id": 7,
+      "name": "7-sonli DMTT",
+      "address": "Samarqand sh., 7-hudud",
+      "lat": 39.76442719,
+      "lon": 67.28821564,
+      "rating": 4.9,
+      "phone": "+998662340007",
+      "clubs": [
+        "Ingliz tili",
+        "Matematika"
+      ],
+      "groups": [
+        {
+          "name": "Ingliz tili",
+          "cap": 25,
+          "count": 25
+        }
+      ],
+      "mahalla": "7-hudud, Ggagarin mahallasi",
+      "landmark": "Universitet bulvari"
+    },
+    {
+      "id": 8,
+      "name": "8-sonli DMTT",
+      "address": "Samarqand sh., 8-hudud",
+      "lat": 39.75572968,
+      "lon": 67.28311157,
+      "rating": 4.3,
+      "phone": "+998662340008",
+      "clubs": [
+        "Raqs",
+        "Musiqa"
+      ],
+      "groups": [
+        {
+          "name": "Raqs",
+          "cap": 20,
+          "count": 16
+        }
+      ],
+      "mahalla": "8-hudud, Motrid mahallasi",
+      "landmark": "Maktab yonida"
+    },
+    {
+      "id": 9,
+      "name": "9-sonli DMTT",
+      "address": "Samarqand sh., 9-hudud",
+      "lat": 39.76014328,
+      "lon": 67.27340698,
+      "rating": 4.5,
+      "phone": "+998662340009",
+      "clubs": [
+        "Shaxmat",
+        "Rus tili"
+      ],
+      "groups": [
+        {
+          "name": "Shaxmat",
+          "cap": 20,
+          "count": 19
+        }
+      ],
+      "mahalla": "9-hudud, Temiryo'lchilar mahallasi",
+      "landmark": "Maktab yonida"
+    },
+    {
+      "id": 10,
+      "name": "10-sonli DMTT",
+      "address": "Samarqand sh., 10-hudud",
+      "lat": 39.76276016,
+      "lon": 67.26819611,
+      "rating": 4.7,
+      "phone": "+998662340010",
+      "clubs": [
+        "Ingliz tili",
+        "Logopediya"
+      ],
+      "groups": [
+        {
+          "name": "Ingliz tili",
+          "cap": 25,
+          "count": 21
+        }
+      ],
+      "mahalla": "10-hudud, Ggagarin mahallasi",
+      "landmark": "Registon maydoni yaqinida"
+    },
+    {
+      "id": 11,
+      "name": "11-sonli DMTT",
+      "address": "Samarqand sh., 11-hudud",
+      "lat": 39.75760269,
+      "lon": 67.38375092,
+      "rating": 4.6,
+      "phone": "+998662340011",
+      "clubs": [
+        "Sport",
+        "Gimnastika"
+      ],
+      "groups": [
+        {
+          "name": "Sport",
+          "cap": 25,
+          "count": 23
+        }
+      ],
+      "mahalla": "11-hudud, Zarafshon mahallasi",
+      "landmark": "Universitet bulvari"
+    },
+    {
+      "id": 12,
+      "name": "12-sonli DMTT",
+      "address": "Samarqand sh., 12-hudud",
+      "lat": 39.76451111,
+      "lon": 67.38282776,
+      "rating": 4.8,
+      "phone": "+998662340012",
+      "clubs": [
+        "Mental arifmetika",
+        "Ingliz tili"
+      ],
+      "groups": [
+        {
+          "name": "Mental arifmetika",
+          "cap": 20,
+          "count": 15
+        }
+      ],
+      "mahalla": "12-hudud, Sug'diyona mahallasi",
+      "landmark": "Markaziy stadion yonida"
+    },
+    {
+      "id": 13,
+      "name": "13-sonli DMTT",
+      "address": "Samarqand sh., 13-hudud",
+      "lat": 39.78581238,
+      "lon": 67.24762726,
+      "rating": 4.4,
+      "phone": "+998662340013",
+      "clubs": [
+        "Rasm",
+        "Loy ishi"
+      ],
+      "groups": [
+        {
+          "name": "Rasm",
+          "cap": 20,
+          "count": 18
+        }
+      ],
+      "mahalla": "13-hudud, Rudakiy mahallasi",
+      "landmark": "Maktab yonida"
+    },
+    {
+      "id": 14,
+      "name": "14-sonli DMTT",
+      "address": "Samarqand sh., 14-hudud",
+      "lat": 39.60176468,
+      "lon": 67.36036682,
+      "rating": 4.5,
+      "phone": "+998662340014",
+      "clubs": [
+        "Musiqa",
+        "Raqs"
+      ],
+      "groups": [
+        {
+          "name": "Musiqa",
+          "cap": 25,
+          "count": 20
+        }
+      ],
+      "mahalla": "14-hudud, Motrid mahallasi",
+      "landmark": "Markaziy stadion yonida"
+    },
+    {
+      "id": 15,
+      "name": "15-sonli DMTT",
+      "address": "Samarqand sh., 15-hudud",
+      "lat": 39.6995697,
+      "lon": 67.38434601,
+      "rating": 4.6,
+      "phone": "+998662340015",
+      "clubs": [
+        "Ingliz tili",
+        "Rus tili"
+      ],
+      "groups": [
+        {
+          "name": "Ingliz tili",
+          "cap": 20,
+          "count": 17
+        }
+      ],
+      "mahalla": "15-hudud, Siyob mahallasi",
+      "landmark": "Pedagogika instituti yaqinida"
+    },
+    {
+      "id": 16,
+      "name": "16-sonli DMTT",
+      "address": "Samarqand sh., 16-hudud",
+      "lat": 39.73789215,
+      "lon": 67.33200073,
+      "rating": 4.7,
+      "phone": "+998662340016",
+      "clubs": [
+        "Robototexnika",
+        "Matematika"
+      ],
+      "groups": [
+        {
+          "name": "Robototexnika",
+          "cap": 20,
+          "count": 20
+        }
+      ],
+      "mahalla": "16-hudud, Geofizika mahallasi",
+      "landmark": "Registon maydoni yaqinida"
+    },
+    {
+      "id": 17,
+      "name": "17-sonli DMTT",
+      "address": "Samarqand sh., 17-hudud",
+      "lat": 39.777668,
+      "lon": 67.22707367,
+      "rating": 4.3,
+      "phone": "+998662340017",
+      "clubs": [
+        "Sport",
+        "Karate"
+      ],
+      "groups": [
+        {
+          "name": "Sport",
+          "cap": 25,
+          "count": 15
+        }
+      ],
+      "mahalla": "17-hudud, Temiryo'lchilar mahallasi",
+      "landmark": "Hokimiyat binosi orqasida"
+    },
+    {
+      "id": 18,
+      "name": "18-sonli DMTT",
+      "address": "Samarqand sh., 18-hudud",
+      "lat": 39.67995453,
+      "lon": 67.34668732,
+      "rating": 4.5,
+      "phone": "+998662340018",
+      "clubs": [
+        "Raqs",
+        "Gimnastika"
+      ],
+      "groups": [
+        {
+          "name": "Raqs",
+          "cap": 20,
+          "count": 19
+        }
+      ],
+      "mahalla": "18-hudud, Temiryo'lchilar mahallasi",
+      "landmark": "Maktab yonida"
+    },
+    {
+      "id": 20,
+      "name": "20-sonli DMTT",
+      "address": "Samarqand sh., 20-hudud",
+      "lat": 39.69245148,
+      "lon": 67.24021149,
+      "rating": 4.8,
+      "phone": "+998662340020",
+      "clubs": [
+        "Ingliz tili",
+        "Mental arifmetika"
+      ],
+      "groups": [
+        {
+          "name": "Ingliz tili",
+          "cap": 25,
+          "count": 24
+        }
+      ],
+      "mahalla": "20-hudud, Farhod mahallasi",
+      "landmark": "Universitet bulvari"
+    },
+    {
+      "id": 21,
+      "name": "21-sonli DMTT",
+      "address": "Samarqand sh., 21-hudud",
+      "lat": 39.59784317,
+      "lon": 67.32663727,
+      "rating": 4.4,
+      "phone": "+998662340021",
+      "clubs": [
+        "Musiqa",
+        "Ashula"
+      ],
+      "groups": [
+        {
+          "name": "Musiqa",
+          "cap": 20,
+          "count": 16
+        }
+      ],
+      "mahalla": "21-hudud, Ggagarin mahallasi",
+      "landmark": "Vokzal yonida"
+    },
+    {
+      "id": 22,
+      "name": "22-sonli DMTT",
+      "address": "Samarqand sh., 22-hudud",
+      "lat": 39.63895798,
+      "lon": 67.25875854,
+      "rating": 4.6,
+      "phone": "+998662340022",
+      "clubs": [
+        "Rasm",
+        "Dizayn"
+      ],
+      "groups": [
+        {
+          "name": "Rasm",
+          "cap": 20,
+          "count": 14
+        }
+      ],
+      "mahalla": "22-hudud, Beruniy mahallasi",
+      "landmark": "Korzinka supermarketi ro'parasida"
+    },
+    {
+      "id": 23,
+      "name": "23-sonli DMTT",
+      "address": "Samarqand sh., 23-hudud",
+      "lat": 39.72235107,
+      "lon": 67.29816437,
+      "rating": 4.7,
+      "phone": "+998662340023",
+      "clubs": [
+        "Shaxmat",
+        "Mantiq"
+      ],
+      "groups": [
+        {
+          "name": "Mantiq",
+          "cap": 20,
+          "count": 18
+        }
+      ],
+      "mahalla": "23-hudud, Xo'ja Ahror mahallasi",
+      "landmark": "Viloyat shifoxonasi yonida"
+    },
+    {
+      "id": 24,
+      "name": "24-sonli DMTT",
+      "address": "Samarqand sh., 24-hudud",
+      "lat": 39.7830658,
+      "lon": 67.30770111,
+      "rating": 4.5,
+      "phone": "+998662340024",
+      "clubs": [
+        "Ingliz tili",
+        "Sport"
+      ],
+      "groups": [
+        {
+          "name": "Ingliz tili",
+          "cap": 25,
+          "count": 20
+        }
+      ],
+      "mahalla": "24-hudud, Sug'diyona mahallasi",
+      "landmark": "Istirohat bog'i yonida"
+    },
+    {
+      "id": 25,
+      "name": "25-sonli DMTT",
+      "address": "Samarqand sh., 25-hudud",
+      "lat": 39.7057724,
+      "lon": 67.21875763,
+      "rating": 4.3,
+      "phone": "+998662340025",
+      "clubs": [
+        "Rus tili",
+        "Adabiyot"
+      ],
+      "groups": [
+        {
+          "name": "Rus tili",
+          "cap": 20,
+          "count": 15
+        }
+      ],
+      "mahalla": "25-hudud, Xo'ja Ahror mahallasi",
+      "landmark": "Siyob bozori orqasida"
+    },
+    {
+      "id": 26,
+      "name": "26-sonli DMTT",
+      "address": "Samarqand sh., 26-hudud",
+      "lat": 39.6761322,
+      "lon": 67.26257324,
+      "rating": 4.6,
+      "phone": "+998662340026",
+      "clubs": [
+        "Raqs",
+        "Teatr"
+      ],
+      "groups": [
+        {
+          "name": "Raqs",
+          "cap": 20,
+          "count": 19
+        }
+      ],
+      "mahalla": "26-hudud, Rudakiy mahallasi",
+      "landmark": "Universitet bulvari"
+    },
+    {
+      "id": 27,
+      "name": "27-sonli DMTT",
+      "address": "Samarqand sh., 27-hudud",
+      "lat": 39.77771378,
+      "lon": 67.3099823,
+      "rating": 4.8,
+      "phone": "+998662340027",
+      "clubs": [
+        "Robototexnika",
+        "IT"
+      ],
+      "groups": [
+        {
+          "name": "Robototexnika",
+          "cap": 15,
+          "count": 15
+        }
+      ],
+      "mahalla": "27-hudud, Farhod mahallasi",
+      "landmark": "Oloy bozori yaqinida"
+    },
+    {
+      "id": 28,
+      "name": "28-sonli DMTT",
+      "address": "Samarqand sh., 28-hudud",
+      "lat": 39.8255043,
+      "lon": 67.42173004,
+      "rating": 4.4,
+      "phone": "+998662340028",
+      "clubs": [
+        "Musiqa",
+        "Xalq cholg'ulari"
+      ],
+      "groups": [
+        {
+          "name": "Musiqa",
+          "cap": 20,
+          "count": 12
+        }
+      ],
+      "mahalla": "28-hudud, Geofizika mahallasi",
+      "landmark": "Viloyat shifoxonasi yonida"
+    },
+    {
+      "id": 29,
+      "name": "29-sonli DMTT",
+      "address": "Samarqand sh., 29-hudud",
+      "lat": 39.61381149,
+      "lon": 67.28142548,
+      "rating": 4.5,
+      "phone": "+998662340029",
+      "clubs": [
+        "Sport",
+        "Kurash"
+      ],
+      "groups": [
+        {
+          "name": "Sport",
+          "cap": 25,
+          "count": 22
+        }
+      ],
+      "mahalla": "29-hudud, Motrid mahallasi",
+      "landmark": "Siyob bozori orqasida"
+    },
+    {
+      "id": 30,
+      "name": "30-sonli DMTT",
+      "address": "Samarqand sh., 30-hudud",
+      "lat": 39.77898026,
+      "lon": 67.42514038,
+      "rating": 4.7,
+      "phone": "+998662340030",
+      "clubs": [
+        "Ingliz tili",
+        "Matematika"
+      ],
+      "groups": [
+        {
+          "name": "Ingliz tili",
+          "cap": 20,
+          "count": 18
+        }
+      ],
+      "mahalla": "30-hudud, Temiryo'lchilar mahallasi",
+      "landmark": "Pedagogika instituti yaqinida"
+    },
+    {
+      "id": 33,
+      "name": "33-sonli DMTT",
+      "address": "Samarqand sh., 33-hudud",
+      "lat": 39.74041748,
+      "lon": 67.37062836,
+      "rating": 4.6,
+      "phone": "+998662340033",
+      "clubs": [
+        "Rasm",
+        "Haykaltaroshlik"
+      ],
+      "groups": [
+        {
+          "name": "Rasm",
+          "cap": 15,
+          "count": 10
+        }
+      ],
+      "mahalla": "33-hudud, So'g'diyona mahallasi",
+      "landmark": "Siyob bozori orqasida"
+    },
+    {
+      "id": 34,
+      "name": "34-sonli DMTT",
+      "address": "Samarqand sh., 34-hudud",
+      "lat": 39.75118637,
+      "lon": 67.27560425,
+      "rating": 4.5,
+      "phone": "+998662340034",
+      "clubs": [
+        "Mental arifmetika",
+        "Shaxmat"
+      ],
+      "groups": [
+        {
+          "name": "Mental arifmetika",
+          "cap": 20,
+          "count": 17
+        }
+      ],
+      "mahalla": "34-hudud, Navoiy mahallasi",
+      "landmark": "Registon maydoni yaqinida"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+13:22:19 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+13:22:19 | INFO | tortoise | Tortoise-ORM started, {'default': <tortoise.backends.sqlite.client.SqliteClient object at 0x0000021E2100BD70>}, {'models': {'Analytics': <class 'app.models.analytics.Analytics'>, 'Attendance': <class 'app.models.child.Attendance'>, 'Child': <class 'app.models.child.Child'>, 'Club': <class 'app.models.club.Club'>, 'Enrollment': <class 'app.models.child.Enrollment'>, 'Payment': <class 'app.models.payment.Payment'>, 'SubstituteRequest': <class 'app.models.club.SubstituteRequest'>, 'User': <class 'app.models.user.User'>}}
+13:22:19 | INFO | tortoise | Tortoise-ORM generating schema
+13:27:52 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+13:27:53 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+13:27:53 | INFO | tortoise | Tortoise-ORM started, {'default': <tortoise.backends.sqlite.client.SqliteClient object at 0x0000016BAC33F110>}, {'models': {'Analytics': <class 'app.models.analytics.Analytics'>, 'Attendance': <class 'app.models.child.Attendance'>, 'Child': <class 'app.models.child.Child'>, 'Club': <class 'app.models.club.Club'>, 'Enrollment': <class 'app.models.child.Enrollment'>, 'Payment': <class 'app.models.payment.Payment'>, 'SubstituteRequest': <class 'app.models.club.SubstituteRequest'>, 'User': <class 'app.models.user.User'>}}
+13:27:53 | INFO | tortoise | Tortoise-ORM generating schema
+13:27:53 | WARNING | __main__ | ⚠️ Tortoise ORM init xatosi (bu normal): Cannot operate on a closed database.
+13:29:53 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+13:29:56 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+13:29:56 | WARNING | __main__ | ⚠️ Tortoise ORM init xatosi (bu normal): Cannot operate on a closed database.
+13:29:59 | INFO | tortoise | Tortoise-ORM started, {'default': <tortoise.backends.sqlite.client.SqliteClient object at 0x000001DF2698E150>}, {'models': {'Analytics': <class 'app.models.analytics.Analytics'>, 'Attendance': <class 'app.models.child.Attendance'>, 'Child': <class 'app.models.child.Child'>, 'Club': <class 'app.models.club.Club'>, 'Enrollment': <class 'app.models.child.Enrollment'>, 'Payment': <class 'app.models.payment.Payment'>, 'SubstituteRequest': <class 'app.models.club.SubstituteRequest'>, 'User': <class 'app.models.user.User'>}}
+13:29:59 | INFO | tortoise | Tortoise-ORM generating schema

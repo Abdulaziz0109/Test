@@ -1,0 +1,392 @@
+[
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T13:31:56.738955"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T13:31:56.763514"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T13:31:56.781877"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T13:31:56.798055"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T13:31:56.811744"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T13:31:56.825988"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T13:31:56.840969"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T13:31:56.858764"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T13:53:03.469771"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: 🤖 Yordamchi",
+    "ts": "2026-02-27T13:53:08.405563"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: salom sen kimsan , men kimman",
+    "ts": "2026-02-27T13:53:20.338537"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: Men aslida adminman",
+    "ts": "2026-02-27T13:53:44.134271"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: nega tizim meni mehmon sifatida taniyabdi",
+    "ts": "2026-02-27T13:54:04.578157"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: xmm",
+    "ts": "2026-02-27T13:54:23.570510"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: bolalar togaragi haftada 1 kun bolsa kam emasmi oy",
+    "ts": "2026-02-27T13:55:26.151829"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /menu",
+    "ts": "2026-02-27T13:56:10.918945"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /menu",
+    "ts": "2026-02-27T17:18:20.489301"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T17:19:04.764223"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T17:49:39.242797"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: 🤖 Yordamchi",
+    "ts": "2026-02-27T17:50:01.508135"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /menu",
+    "ts": "2026-02-27T17:50:08.263398"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: 🤖 Yordamchi",
+    "ts": "2026-02-27T17:55:57.120411"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T17:56:00.583910"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: 🤖 Yordamchi",
+    "ts": "2026-02-27T17:56:01.946879"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T17:56:04.567744"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T17:57:03.244141"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T17:58:16.870183"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: 🤖 Yordamchi",
+    "ts": "2026-02-27T17:58:18.185013"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: ⬅️ Orqaga",
+    "ts": "2026-02-27T17:58:19.955823"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T18:03:52.006974"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-27T18:04:30.581601"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-28T11:14:20.875532"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-28T11:14:20.897005"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-28T11:18:17.912229"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-28T11:46:59.664949"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: 📈 Hisobotlar",
+    "ts": "2026-02-28T11:47:03.085194"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: ✅ Davomat",
+    "ts": "2026-02-28T11:47:04.939728"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: 💳 To'lovlar",
+    "ts": "2026-02-28T11:47:07.377941"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: ❗️Qarzdorlar",
+    "ts": "2026-02-28T11:47:08.317948"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: 👩‍🏫 O'qituvchilar",
+    "ts": "2026-02-28T11:47:10.443684"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: 📋 To'garaklar ro'yxati",
+    "ts": "2026-02-28T11:47:11.545505"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-28T11:54:27.007464"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-28T12:05:34.527586"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-28T12:09:05.968936"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-28T14:31:00.658796"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-28T14:31:00.675661"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /link_phone +998900000001",
+    "ts": "2026-02-28T14:31:00.690466"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-28T14:35:13.441004"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /link_phone +998900000001",
+    "ts": "2026-02-28T14:35:22.918262"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-28T14:35:59.054505"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: 📈 Hisobotlar",
+    "ts": "2026-02-28T14:36:02.021902"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: ✅ Davomat",
+    "ts": "2026-02-28T14:36:03.098089"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: 📈 Hisobotlar",
+    "ts": "2026-02-28T14:36:04.401803"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: ❗️Qarzdorlar",
+    "ts": "2026-02-28T14:36:06.143401"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: ❗️Qarzdorlar",
+    "ts": "2026-02-28T14:36:07.013951"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: 💳 To'lovlar",
+    "ts": "2026-02-28T14:36:07.079242"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: 💳 To'lovlar",
+    "ts": "2026-02-28T14:36:07.689190"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: 👩‍🏫 O'qituvchilar",
+    "ts": "2026-02-28T14:36:08.526123"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: 📋 To'garaklar ro'yxati",
+    "ts": "2026-02-28T14:36:09.382833"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /rolni_almashtirish",
+    "ts": "2026-02-28T14:36:11.769551"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /sozlamalar",
+    "ts": "2026-02-28T14:36:13.778437"
+  },
+  {
+    "event": "callback",
+    "user_id": "1020723227",
+    "details": "Callback: settings:lang",
+    "ts": "2026-02-28T14:36:18.288644"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /yordam",
+    "ts": "2026-02-28T14:36:29.213878"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /menu",
+    "ts": "2026-02-28T14:36:36.013634"
+  },
+  {
+    "event": "message",
+    "user_id": "1020723227",
+    "details": "Text: /start",
+    "ts": "2026-02-28T14:36:38.438822"
+  }
+]

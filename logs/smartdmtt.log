@@ -1,0 +1,1126 @@
+13:44:29 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+13:44:33 | INFO | __main__ | ✅ Database yuklandi
+13:44:41 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+13:44:41 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+13:44:41 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+13:44:41 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+13:44:41 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+13:44:41 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+13:44:41 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+13:44:41 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+13:44:41 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+13:44:41 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+13:44:41 | INFO | apscheduler.scheduler | Scheduler started
+13:44:41 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+13:44:41 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+13:44:41 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+13:44:41 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+13:44:41 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+13:44:41 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+13:44:41 | INFO | __main__ | ✅ Scheduler ishga tushdi
+13:44:45 | INFO | __main__ | 🚀 Bot polling boshlandi!
+13:44:45 | INFO | aiogram.dispatcher | Start polling
+13:44:46 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+13:44:47 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+13:48:40 | INFO | aiogram.event | Update id=105519185 is not handled. Duration 30 ms by bot id=8325362583
+13:48:56 | INFO | aiogram.dispatcher | Polling stopped
+13:48:56 | INFO | aiogram.dispatcher | Polling stopped for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+13:48:56 | INFO | __main__ | ⏹ Tizim to'xtatildi
+13:50:02 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+13:50:03 | INFO | __main__ | ✅ Database yuklandi
+13:50:04 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+13:50:04 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+13:50:04 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+13:50:04 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+13:50:04 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+13:50:04 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+13:50:04 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+13:50:04 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+13:50:04 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+13:50:04 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+13:50:04 | INFO | apscheduler.scheduler | Scheduler started
+13:50:04 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+13:50:04 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+13:50:04 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+13:50:04 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+13:50:04 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+13:50:04 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+13:50:04 | INFO | __main__ | ✅ Scheduler ishga tushdi
+13:50:06 | INFO | __main__ | 🚀 Bot polling boshlandi!
+13:50:06 | INFO | aiogram.dispatcher | Start polling
+13:50:08 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+13:50:08 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+13:50:23 | INFO | aiogram.event | Update id=105519186 is not handled. Duration 16 ms by bot id=8325362583
+13:51:17 | INFO | aiogram.event | Update id=105519187 is not handled. Duration 0 ms by bot id=8325362583
+13:51:17 | INFO | aiogram.event | Update id=105519188 is not handled. Duration 0 ms by bot id=8325362583
+13:51:19 | INFO | aiogram.event | Update id=105519189 is not handled. Duration 0 ms by bot id=8325362583
+14:00:05 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+14:00:23 | INFO | __main__ | ✅ Database yuklandi
+14:00:25 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+14:00:25 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+14:00:25 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+14:00:25 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+14:00:25 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+14:00:25 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+14:00:25 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+14:00:25 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+14:00:25 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+14:00:25 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+14:00:25 | INFO | apscheduler.scheduler | Scheduler started
+14:00:25 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+14:00:25 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+14:00:25 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+14:00:25 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+14:00:25 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+14:00:25 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+14:00:25 | INFO | __main__ | ✅ Scheduler ishga tushdi
+14:00:25 | INFO | __main__ | 🚀 Bot polling boshlandi!
+14:00:25 | INFO | aiogram.dispatcher | Start polling
+14:00:26 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+14:00:27 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+14:00:28 | INFO | aiogram.event | Update id=105519190 is handled. Duration 1328 ms by bot id=8325362583
+14:00:45 | INFO | aiogram.event | Update id=105519191 is handled. Duration 2734 ms by bot id=8325362583
+14:01:01 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+14:01:01 | INFO | aiogram.event | Update id=105519192 is handled. Duration 3766 ms by bot id=8325362583
+14:01:20 | INFO | aiogram.event | Update id=105519193 is handled. Duration 1593 ms by bot id=8325362583
+14:01:24 | INFO | aiogram.event | Update id=105519194 is handled. Duration 1655 ms by bot id=8325362583
+14:01:30 | INFO | aiogram.event | Update id=105519195 is handled. Duration 1483 ms by bot id=8325362583
+14:01:34 | INFO | aiogram.event | Update id=105519196 is handled. Duration 2015 ms by bot id=8325362583
+14:01:37 | INFO | aiogram.event | Update id=105519197 is handled. Duration 969 ms by bot id=8325362583
+14:05:12 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+14:05:25 | INFO | __main__ | ✅ Database yuklandi
+14:05:26 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+14:05:26 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+14:05:26 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+14:05:26 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+14:05:26 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+14:05:26 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+14:05:26 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+14:05:26 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+14:05:26 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+14:05:26 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+14:05:26 | INFO | apscheduler.scheduler | Scheduler started
+14:05:26 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+14:05:26 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+14:05:26 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+14:05:26 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+14:05:26 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+14:05:26 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+14:05:26 | INFO | __main__ | ✅ Scheduler ishga tushdi
+14:05:26 | INFO | __main__ | 🚀 Bot polling boshlandi!
+14:05:26 | INFO | aiogram.dispatcher | Start polling
+14:05:28 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+14:05:28 | INFO | aiogram.dispatcher | Polling stopped
+14:12:16 | INFO | aiogram.event | Update id=105519198 is handled. Duration 1610 ms by bot id=8325362583
+14:12:38 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+14:12:38 | INFO | aiogram.event | Update id=105519199 is handled. Duration 2766 ms by bot id=8325362583
+14:12:55 | INFO | aiogram.event | Update id=105519200 is handled. Duration 1328 ms by bot id=8325362583
+14:59:33 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+14:59:49 | INFO | __main__ | ✅ Database yuklandi
+14:59:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+14:59:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+14:59:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+14:59:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+14:59:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+14:59:49 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+14:59:49 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+14:59:49 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+14:59:49 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+14:59:49 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+14:59:49 | INFO | apscheduler.scheduler | Scheduler started
+14:59:49 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+14:59:49 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+14:59:50 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+14:59:50 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+14:59:50 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+14:59:50 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+14:59:50 | INFO | __main__ | ✅ Scheduler ishga tushdi
+14:59:50 | INFO | __main__ | 🚀 Bot polling boshlandi!
+14:59:50 | INFO | aiogram.dispatcher | Start polling
+14:59:51 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+14:59:51 | INFO | aiogram.dispatcher | Polling stopped
+15:08:44 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+15:09:01 | INFO | __main__ | ✅ Database yuklandi
+15:09:01 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:09:01 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:09:01 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:09:01 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:09:01 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:09:01 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+15:09:01 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+15:09:02 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+15:09:02 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+15:09:02 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+15:09:02 | INFO | apscheduler.scheduler | Scheduler started
+15:09:02 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+15:09:02 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+15:09:02 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+15:09:02 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+15:09:02 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+15:09:02 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+15:09:02 | INFO | __main__ | ✅ Scheduler ishga tushdi
+15:09:02 | INFO | __main__ | 🚀 Bot polling boshlandi!
+15:09:02 | INFO | aiogram.dispatcher | Start polling
+15:09:03 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+15:09:03 | INFO | aiogram.dispatcher | Polling stopped
+15:25:58 | INFO | aiogram.event | Update id=105519201 is handled. Duration 1766 ms by bot id=8325362583
+15:33:36 | INFO | aiogram.event | Update id=105519202 is handled. Duration 2172 ms by bot id=8325362583
+15:50:21 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+15:50:32 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+15:50:42 | INFO | __main__ | ✅ Database yuklandi
+15:50:44 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:50:44 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:50:44 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:50:44 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:50:44 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:50:44 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+15:50:44 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+15:50:44 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+15:50:44 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+15:50:44 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+15:50:44 | INFO | apscheduler.scheduler | Scheduler started
+15:50:44 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+15:50:44 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+15:50:44 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+15:50:44 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+15:50:44 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+15:50:44 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+15:50:44 | INFO | __main__ | ✅ Scheduler ishga tushdi
+15:50:44 | INFO | __main__ | 🚀 Bot polling boshlandi!
+15:50:44 | INFO | aiogram.dispatcher | Start polling
+15:50:47 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+15:50:48 | INFO | aiogram.dispatcher | Polling stopped
+15:50:53 | INFO | __main__ | ✅ Database yuklandi
+15:50:54 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:50:54 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:50:54 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:50:54 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:50:54 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+15:50:54 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+15:50:54 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+15:50:54 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+15:50:54 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+15:50:54 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+15:50:54 | INFO | apscheduler.scheduler | Scheduler started
+15:50:54 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+15:50:54 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+15:50:54 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+15:50:54 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+15:50:54 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+15:50:54 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+15:50:54 | INFO | __main__ | ✅ Scheduler ishga tushdi
+15:50:54 | INFO | __main__ | 🚀 Bot polling boshlandi!
+15:50:54 | INFO | aiogram.dispatcher | Start polling
+15:50:56 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+15:50:56 | INFO | aiogram.dispatcher | Polling stopped
+16:31:26 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+16:31:42 | INFO | __main__ | ✅ Database yuklandi
+16:31:44 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:31:44 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:31:44 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:31:44 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:31:44 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:31:44 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+16:31:44 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+16:31:44 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+16:31:44 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+16:31:44 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+16:31:44 | INFO | apscheduler.scheduler | Scheduler started
+16:31:44 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+16:31:44 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+16:31:44 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+16:31:44 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+16:31:44 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+16:31:44 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+16:31:44 | INFO | __main__ | ✅ Scheduler ishga tushdi
+16:31:44 | INFO | __main__ | 🚀 Bot polling boshlandi!
+16:31:44 | INFO | aiogram.dispatcher | Start polling
+16:31:46 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+16:31:47 | INFO | aiogram.dispatcher | Polling stopped
+16:39:01 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+16:39:12 | INFO | __main__ | ✅ Database yuklandi
+16:39:13 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:39:13 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:39:13 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:39:13 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:39:13 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:39:13 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+16:39:13 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+16:39:13 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+16:39:13 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+16:39:13 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+16:39:13 | INFO | apscheduler.scheduler | Scheduler started
+16:39:13 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+16:39:13 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+16:39:13 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+16:39:13 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+16:39:13 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+16:39:13 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+16:39:13 | INFO | __main__ | ✅ Scheduler ishga tushdi
+16:39:13 | INFO | __main__ | 🚀 Bot polling boshlandi!
+16:39:13 | INFO | aiogram.dispatcher | Start polling
+16:39:15 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+16:39:16 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+16:44:12 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+16:44:33 | INFO | __main__ | ✅ Database yuklandi
+16:44:34 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:44:34 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:44:34 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:44:34 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:44:34 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:44:34 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+16:44:34 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+16:44:34 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+16:44:34 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+16:44:34 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+16:44:34 | INFO | apscheduler.scheduler | Scheduler started
+16:44:34 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+16:44:34 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+16:44:34 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+16:44:34 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+16:44:34 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+16:44:34 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+16:44:34 | INFO | __main__ | ✅ Scheduler ishga tushdi
+16:44:34 | INFO | __main__ | 🚀 Bot polling boshlandi!
+16:44:34 | INFO | aiogram.dispatcher | Start polling
+16:44:36 | INFO | aiogram.dispatcher | Polling stopped
+16:45:50 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+16:46:05 | INFO | __main__ | ✅ Database yuklandi
+16:46:07 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:46:07 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:46:07 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:46:07 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:46:07 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:46:07 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+16:46:07 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+16:46:07 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+16:46:07 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+16:46:07 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+16:46:07 | INFO | apscheduler.scheduler | Scheduler started
+16:46:07 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+16:46:07 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+16:46:07 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+16:46:07 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+16:46:07 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+16:46:07 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+16:46:07 | INFO | __main__ | ✅ Scheduler ishga tushdi
+16:46:07 | INFO | __main__ | 🚀 Bot polling boshlandi!
+16:46:07 | INFO | aiogram.dispatcher | Start polling
+16:46:09 | INFO | aiogram.dispatcher | Polling stopped
+16:48:28 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+16:48:55 | INFO | __main__ | ✅ Database yuklandi
+16:48:57 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:48:57 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:48:57 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:48:57 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:48:57 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+16:48:57 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+16:48:57 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+16:48:57 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+16:48:57 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+16:48:57 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+16:48:57 | INFO | apscheduler.scheduler | Scheduler started
+16:48:57 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+16:48:57 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+16:48:57 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+16:48:57 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+16:48:57 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+16:48:57 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+16:48:57 | INFO | __main__ | ✅ Scheduler ishga tushdi
+16:48:57 | INFO | __main__ | 🚀 Bot polling boshlandi!
+16:48:57 | INFO | aiogram.dispatcher | Start polling
+16:49:04 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+16:49:05 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+16:49:17 | ERROR | asyncio | Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+17:56:48 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+17:57:00 | INFO | __main__ | ✅ Database yuklandi
+17:57:01 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:57:01 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:57:01 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:57:01 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:57:01 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:57:01 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+17:57:01 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+17:57:01 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+17:57:01 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+17:57:01 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+17:57:01 | INFO | apscheduler.scheduler | Scheduler started
+17:57:01 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+17:57:01 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+17:57:01 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+17:57:01 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+17:57:01 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+17:57:01 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+17:57:01 | INFO | __main__ | ✅ Scheduler ishga tushdi
+17:57:01 | INFO | __main__ | 🚀 Bot polling boshlandi!
+17:57:01 | INFO | aiogram.dispatcher | Start polling
+17:57:03 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+17:57:04 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+17:58:05 | ERROR | asyncio | Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\User\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] Удаленный хост принудительно разорвал существующее подключение
+17:59:31 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+17:59:44 | INFO | __main__ | ✅ Database yuklandi
+17:59:45 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:59:45 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:59:45 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:59:45 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:59:45 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+17:59:45 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+17:59:46 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+17:59:46 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+17:59:46 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+17:59:46 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+17:59:46 | INFO | apscheduler.scheduler | Scheduler started
+17:59:46 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+17:59:46 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+17:59:46 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+17:59:46 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+17:59:46 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+17:59:46 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+17:59:46 | INFO | __main__ | ✅ Scheduler ishga tushdi
+17:59:46 | INFO | __main__ | 🚀 Bot polling boshlandi!
+17:59:46 | INFO | aiogram.dispatcher | Start polling
+17:59:48 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+17:59:49 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+18:03:21 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+18:03:36 | INFO | __main__ | ✅ Database yuklandi
+18:03:37 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:03:37 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:03:37 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:03:37 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:03:37 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:03:37 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+18:03:37 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+18:03:37 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+18:03:37 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+18:03:37 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+18:03:37 | INFO | apscheduler.scheduler | Scheduler started
+18:03:37 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+18:03:37 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+18:03:37 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+18:03:37 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+18:03:37 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+18:03:37 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+18:03:37 | INFO | __main__ | ✅ Scheduler ishga tushdi
+18:03:37 | INFO | __main__ | 🚀 Bot polling boshlandi!
+18:03:37 | INFO | aiogram.dispatcher | Start polling
+18:03:39 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+18:03:40 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+18:06:17 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+18:06:29 | INFO | __main__ | ✅ Database yuklandi
+18:06:30 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:06:30 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:06:30 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:06:30 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:06:30 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:06:30 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+18:06:30 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+18:06:30 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+18:06:30 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+18:06:30 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+18:06:30 | INFO | apscheduler.scheduler | Scheduler started
+18:06:30 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+18:06:30 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+18:06:30 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+18:06:30 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+18:06:30 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+18:06:30 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+18:06:30 | INFO | __main__ | ✅ Scheduler ishga tushdi
+18:06:30 | INFO | __main__ | 🚀 Bot polling boshlandi!
+18:06:30 | INFO | aiogram.dispatcher | Start polling
+18:06:32 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+18:06:33 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+18:08:57 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+18:09:09 | INFO | __main__ | ✅ Database yuklandi
+18:09:10 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:09:10 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:09:10 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:09:10 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:09:10 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:09:10 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+18:09:10 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+18:09:10 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+18:09:10 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+18:09:10 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+18:09:10 | INFO | apscheduler.scheduler | Scheduler started
+18:09:10 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+18:09:10 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+18:09:10 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+18:09:10 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+18:09:10 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+18:09:10 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+18:09:10 | INFO | __main__ | ✅ Scheduler ishga tushdi
+18:09:10 | INFO | __main__ | 🚀 Bot polling boshlandi!
+18:09:10 | INFO | aiogram.dispatcher | Start polling
+18:09:13 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+18:09:14 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+18:10:35 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+18:10:47 | INFO | __main__ | ✅ Database yuklandi
+18:10:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:10:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:10:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:10:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:10:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:10:49 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+18:10:49 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+18:10:49 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+18:10:49 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+18:10:49 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+18:10:49 | INFO | apscheduler.scheduler | Scheduler started
+18:10:49 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+18:10:49 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+18:10:49 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+18:10:49 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+18:10:49 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+18:10:49 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+18:10:49 | INFO | __main__ | ✅ Scheduler ishga tushdi
+18:10:49 | INFO | __main__ | 🚀 Bot polling boshlandi!
+18:10:49 | INFO | aiogram.dispatcher | Start polling
+18:10:52 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+18:10:52 | INFO | tortoise | Tortoise-ORM started, {'default': <tortoise.backends.sqlite.client.SqliteClient object at 0x000001A0A58742F0>}, <tortoise.apps.Apps object at 0x000001A0A5874350>
+18:10:52 | INFO | tortoise | Tortoise-ORM generating schema
+18:10:53 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+18:20:25 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+18:20:37 | INFO | __main__ | ✅ Database yuklandi
+18:20:38 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:20:38 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:20:38 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:20:38 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:20:38 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:20:38 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+18:20:38 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+18:20:38 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+18:20:38 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+18:20:38 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+18:20:38 | INFO | apscheduler.scheduler | Scheduler started
+18:20:38 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+18:20:38 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+18:20:38 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+18:20:38 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+18:20:38 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+18:20:38 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+18:20:38 | INFO | __main__ | ✅ Scheduler ishga tushdi
+18:20:38 | INFO | __main__ | 🚀 Bot polling boshlandi!
+18:20:38 | INFO | aiogram.dispatcher | Start polling
+18:20:40 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+18:20:40 | INFO | tortoise | Tortoise-ORM started, {'default': <tortoise.backends.sqlite.client.SqliteClient object at 0x00000249941E3890>}, <tortoise.apps.Apps object at 0x00000249942744D0>
+18:20:40 | INFO | tortoise | Tortoise-ORM generating schema
+18:20:41 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+18:26:37 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+18:26:48 | INFO | __main__ | ✅ Database yuklandi
+18:26:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:26:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:26:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:26:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:26:49 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+18:26:49 | INFO | apscheduler.scheduler | Added job "💳 To'lov eslatmalari" to job store "default"
+18:26:49 | INFO | apscheduler.scheduler | Added job "📋 Davomat eslatmalari" to job store "default"
+18:26:49 | INFO | apscheduler.scheduler | Added job "📊 Haftalik hisobot" to job store "default"
+18:26:49 | INFO | apscheduler.scheduler | Added job "🔄 Cache yangilash" to job store "default"
+18:26:49 | INFO | apscheduler.scheduler | Added job "🎂 Tug'ilgan kun tabriklar" to job store "default"
+18:26:49 | INFO | apscheduler.scheduler | Scheduler started
+18:26:49 | INFO | scheduler | ✅ Scheduler ishga tushdi. Rejalashtirilgan vazifalar:
+18:26:49 | INFO | scheduler |    • 🔄 Cache yangilash → 2026-02-25 00:05:00+05:00
+18:26:49 | INFO | scheduler |    • 🎂 Tug'ilgan kun tabriklar → 2026-02-25 08:00:00+05:00
+18:26:49 | INFO | scheduler |    • 📋 Davomat eslatmalari → 2026-02-25 08:30:00+05:00
+18:26:49 | INFO | scheduler |    • 💳 To'lov eslatmalari → 2026-02-25 09:00:00+05:00
+18:26:49 | INFO | scheduler |    • 📊 Haftalik hisobot → 2026-03-02 09:00:00+05:00
+18:26:49 | INFO | __main__ | ✅ Scheduler ishga tushdi
+18:26:49 | INFO | __main__ | 🚀 Bot polling boshlandi!
+18:26:49 | INFO | aiogram.dispatcher | Start polling
+18:26:51 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+18:26:51 | INFO | tortoise | Tortoise-ORM started, {'default': <tortoise.backends.sqlite.client.SqliteClient object at 0x000002D5B33D4E30>}, <tortoise.apps.Apps object at 0x000002D5B338C5F0>
+18:26:51 | INFO | tortoise | Tortoise-ORM generating schema
+18:26:52 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+19:49:43 | INFO | aiogram.event | Update id=105519203 is handled. Duration 1671 ms by bot id=8325362583
+22:57:36 | INFO | aiogram.event | Update id=105519204 is handled. Duration 1516 ms by bot id=8325362583
+22:57:54 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:57:54 | INFO | aiogram.event | Update id=105519205 is handled. Duration 3610 ms by bot id=8325362583
+22:58:50 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:58:50 | INFO | aiogram.event | Update id=105519206 is handled. Duration 1312 ms by bot id=8325362583
+22:59:49 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+22:59:50 | INFO | aiogram.event | Update id=105519207 is handled. Duration 2657 ms by bot id=8325362583
+23:00:15 | INFO | aiogram.event | Update id=105519208 is handled. Duration 421 ms by bot id=8325362583
+23:00:34 | INFO | httpx | HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+23:00:34 | INFO | aiogram.event | Update id=105519209 is handled. Duration 3437 ms by bot id=8325362583
+00:05:00 | INFO | apscheduler.executors.default | Running job "🔄 Cache yangilash (trigger: cron[hour='0', minute='5'], next run at: 2026-02-26 00:05:00 +05)" (scheduled at 2026-02-25 00:05:00+05:00)
+00:05:00 | INFO | scheduler | ✅ Kunlik cache yangilandi
+00:05:00 | INFO | apscheduler.executors.default | Job "🔄 Cache yangilash (trigger: cron[hour='0', minute='5'], next run at: 2026-02-26 00:05:00 +05)" executed successfully
+06:44:19 | INFO | aiogram.event | Update id=105519210 is handled. Duration 812 ms by bot id=8325362583
+08:00:00 | INFO | apscheduler.executors.default | Running job "🎂 Tug'ilgan kun tabriklar (trigger: cron[hour='8', minute='0'], next run at: 2026-02-26 08:00:00 +05)" (scheduled at 2026-02-25 08:00:00+05:00)
+08:00:00 | ERROR | scheduler | Tug'ilgan kun tabrik xatosi: module 'database' has no attribute 'get_all_children'
+08:00:00 | INFO | apscheduler.executors.default | Job "🎂 Tug'ilgan kun tabriklar (trigger: cron[hour='8', minute='0'], next run at: 2026-02-26 08:00:00 +05)" executed successfully
+08:30:00 | INFO | apscheduler.executors.default | Running job "📋 Davomat eslatmalari (trigger: cron[day_of_week='mon-sat', hour='8', minute='30'], next run at: 2026-02-26 08:30:00 +05)" (scheduled at 2026-02-25 08:30:00+05:00)
+08:30:00 | ERROR | scheduler | Davomat eslatmasi umumiy xatosi: module 'database' has no attribute 'get_all_users'
+08:30:00 | INFO | apscheduler.executors.default | Job "📋 Davomat eslatmalari (trigger: cron[day_of_week='mon-sat', hour='8', minute='30'], next run at: 2026-02-26 08:30:00 +05)" executed successfully
+09:00:00 | INFO | apscheduler.executors.default | Running job "💳 To'lov eslatmalari (trigger: cron[hour='9', minute='0'], next run at: 2026-02-26 09:00:00 +05)" (scheduled at 2026-02-25 09:00:00+05:00)
+09:00:00 | ERROR | scheduler | To'lov eslatmasi umumiy xatosi: module 'database' has no attribute 'get_all_payments'
+09:00:00 | INFO | apscheduler.executors.default | Job "💳 To'lov eslatmalari (trigger: cron[hour='9', minute='0'], next run at: 2026-02-26 09:00:00 +05)" executed successfully
+12:30:57 | INFO | aiogram.event | Update id=105519211 is handled. Duration 1671 ms by bot id=8325362583
+13:19:46 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 121] Превышен таймаут семафора
+13:19:47 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8325362583)
+13:20:09 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+13:20:09 | WARNING | aiogram.dispatcher | Sleep for 1.219593 seconds and try again... (tryings = 1, bot id = 8325362583)
+13:20:31 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+13:20:31 | WARNING | aiogram.dispatcher | Sleep for 1.636383 seconds and try again... (tryings = 2, bot id = 8325362583)
+13:20:54 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+13:20:54 | WARNING | aiogram.dispatcher | Sleep for 2.268809 seconds and try again... (tryings = 3, bot id = 8325362583)
+13:21:17 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Превышен таймаут семафора]
+13:21:17 | WARNING | aiogram.dispatcher | Sleep for 3.005486 seconds and try again... (tryings = 4, bot id = 8325362583)
+13:21:48 | INFO | aiogram.dispatcher | Connection established (tryings = 5, bot id = 8325362583)
+14:19:44 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+14:19:44 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8325362583)
+14:19:45 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:19:45 | WARNING | aiogram.dispatcher | Sleep for 1.325973 seconds and try again... (tryings = 1, bot id = 8325362583)
+14:19:46 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:19:46 | WARNING | aiogram.dispatcher | Sleep for 1.668541 seconds and try again... (tryings = 2, bot id = 8325362583)
+14:19:48 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:19:48 | WARNING | aiogram.dispatcher | Sleep for 2.015473 seconds and try again... (tryings = 3, bot id = 8325362583)
+14:19:50 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:19:50 | WARNING | aiogram.dispatcher | Sleep for 2.698683 seconds and try again... (tryings = 4, bot id = 8325362583)
+14:19:53 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:19:53 | WARNING | aiogram.dispatcher | Sleep for 3.671213 seconds and try again... (tryings = 5, bot id = 8325362583)
+14:19:56 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:19:56 | WARNING | aiogram.dispatcher | Sleep for 4.809582 seconds and try again... (tryings = 6, bot id = 8325362583)
+14:20:01 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:20:01 | WARNING | aiogram.dispatcher | Sleep for 4.941361 seconds and try again... (tryings = 7, bot id = 8325362583)
+14:20:06 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:20:06 | WARNING | aiogram.dispatcher | Sleep for 5.019187 seconds and try again... (tryings = 8, bot id = 8325362583)
+14:20:11 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:20:11 | WARNING | aiogram.dispatcher | Sleep for 4.948968 seconds and try again... (tryings = 9, bot id = 8325362583)
+14:20:16 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:20:16 | WARNING | aiogram.dispatcher | Sleep for 5.139058 seconds and try again... (tryings = 10, bot id = 8325362583)
+14:20:21 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:20:21 | WARNING | aiogram.dispatcher | Sleep for 5.116493 seconds and try again... (tryings = 11, bot id = 8325362583)
+14:20:26 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:20:26 | WARNING | aiogram.dispatcher | Sleep for 4.867037 seconds and try again... (tryings = 12, bot id = 8325362583)
+14:20:31 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:20:31 | WARNING | aiogram.dispatcher | Sleep for 5.216397 seconds and try again... (tryings = 13, bot id = 8325362583)
+14:20:37 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:20:37 | WARNING | aiogram.dispatcher | Sleep for 5.035729 seconds and try again... (tryings = 14, bot id = 8325362583)
+14:20:42 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:20:42 | WARNING | aiogram.dispatcher | Sleep for 5.050366 seconds and try again... (tryings = 15, bot id = 8325362583)
+14:20:47 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:20:47 | WARNING | aiogram.dispatcher | Sleep for 5.044872 seconds and try again... (tryings = 16, bot id = 8325362583)
+14:20:52 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:20:52 | WARNING | aiogram.dispatcher | Sleep for 4.956316 seconds and try again... (tryings = 17, bot id = 8325362583)
+14:20:57 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:20:57 | WARNING | aiogram.dispatcher | Sleep for 5.044366 seconds and try again... (tryings = 18, bot id = 8325362583)
+14:21:02 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:21:02 | WARNING | aiogram.dispatcher | Sleep for 4.935159 seconds and try again... (tryings = 19, bot id = 8325362583)
+14:21:07 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:21:07 | WARNING | aiogram.dispatcher | Sleep for 5.074325 seconds and try again... (tryings = 20, bot id = 8325362583)
+14:21:12 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:21:12 | WARNING | aiogram.dispatcher | Sleep for 4.946821 seconds and try again... (tryings = 21, bot id = 8325362583)
+14:21:17 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:21:17 | WARNING | aiogram.dispatcher | Sleep for 4.933861 seconds and try again... (tryings = 22, bot id = 8325362583)
+14:21:22 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:21:22 | WARNING | aiogram.dispatcher | Sleep for 4.911071 seconds and try again... (tryings = 23, bot id = 8325362583)
+14:21:27 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:21:27 | WARNING | aiogram.dispatcher | Sleep for 4.984054 seconds and try again... (tryings = 24, bot id = 8325362583)
+14:21:32 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:21:32 | WARNING | aiogram.dispatcher | Sleep for 4.997746 seconds and try again... (tryings = 25, bot id = 8325362583)
+14:21:37 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:21:37 | WARNING | aiogram.dispatcher | Sleep for 5.083962 seconds and try again... (tryings = 26, bot id = 8325362583)
+14:21:42 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:21:42 | WARNING | aiogram.dispatcher | Sleep for 4.944268 seconds and try again... (tryings = 27, bot id = 8325362583)
+14:21:47 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:21:47 | WARNING | aiogram.dispatcher | Sleep for 4.938756 seconds and try again... (tryings = 28, bot id = 8325362583)
+14:21:52 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:21:52 | WARNING | aiogram.dispatcher | Sleep for 5.108480 seconds and try again... (tryings = 29, bot id = 8325362583)
+14:21:57 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:21:57 | WARNING | aiogram.dispatcher | Sleep for 4.992218 seconds and try again... (tryings = 30, bot id = 8325362583)
+14:22:03 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:22:03 | WARNING | aiogram.dispatcher | Sleep for 4.945982 seconds and try again... (tryings = 31, bot id = 8325362583)
+14:22:08 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:22:08 | WARNING | aiogram.dispatcher | Sleep for 5.013150 seconds and try again... (tryings = 32, bot id = 8325362583)
+14:22:13 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:22:13 | WARNING | aiogram.dispatcher | Sleep for 4.900314 seconds and try again... (tryings = 33, bot id = 8325362583)
+14:22:18 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:22:18 | WARNING | aiogram.dispatcher | Sleep for 5.078405 seconds and try again... (tryings = 34, bot id = 8325362583)
+14:22:23 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:22:23 | WARNING | aiogram.dispatcher | Sleep for 5.026619 seconds and try again... (tryings = 35, bot id = 8325362583)
+14:22:28 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:22:28 | WARNING | aiogram.dispatcher | Sleep for 4.928928 seconds and try again... (tryings = 36, bot id = 8325362583)
+14:22:33 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:22:33 | WARNING | aiogram.dispatcher | Sleep for 4.956270 seconds and try again... (tryings = 37, bot id = 8325362583)
+14:22:38 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:22:38 | WARNING | aiogram.dispatcher | Sleep for 5.123386 seconds and try again... (tryings = 38, bot id = 8325362583)
+14:22:43 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:22:43 | WARNING | aiogram.dispatcher | Sleep for 5.057123 seconds and try again... (tryings = 39, bot id = 8325362583)
+14:22:48 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:22:48 | WARNING | aiogram.dispatcher | Sleep for 4.987235 seconds and try again... (tryings = 40, bot id = 8325362583)
+14:22:53 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:22:53 | WARNING | aiogram.dispatcher | Sleep for 5.084373 seconds and try again... (tryings = 41, bot id = 8325362583)
+14:22:58 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:22:58 | WARNING | aiogram.dispatcher | Sleep for 5.049435 seconds and try again... (tryings = 42, bot id = 8325362583)
+14:23:03 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:23:03 | WARNING | aiogram.dispatcher | Sleep for 4.944441 seconds and try again... (tryings = 43, bot id = 8325362583)
+14:23:08 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:23:08 | WARNING | aiogram.dispatcher | Sleep for 5.017245 seconds and try again... (tryings = 44, bot id = 8325362583)
+14:23:14 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:23:14 | WARNING | aiogram.dispatcher | Sleep for 5.184696 seconds and try again... (tryings = 45, bot id = 8325362583)
+14:23:19 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:23:19 | WARNING | aiogram.dispatcher | Sleep for 4.837424 seconds and try again... (tryings = 46, bot id = 8325362583)
+14:23:24 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:23:24 | WARNING | aiogram.dispatcher | Sleep for 5.034915 seconds and try again... (tryings = 47, bot id = 8325362583)
+14:23:29 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:23:29 | WARNING | aiogram.dispatcher | Sleep for 4.964031 seconds and try again... (tryings = 48, bot id = 8325362583)
+14:23:34 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:23:34 | WARNING | aiogram.dispatcher | Sleep for 4.910247 seconds and try again... (tryings = 49, bot id = 8325362583)
+14:23:39 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:23:39 | WARNING | aiogram.dispatcher | Sleep for 4.989339 seconds and try again... (tryings = 50, bot id = 8325362583)
+14:23:44 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:23:44 | WARNING | aiogram.dispatcher | Sleep for 5.100072 seconds and try again... (tryings = 51, bot id = 8325362583)
+14:23:49 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:23:49 | WARNING | aiogram.dispatcher | Sleep for 5.041652 seconds and try again... (tryings = 52, bot id = 8325362583)
+14:23:54 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:23:54 | WARNING | aiogram.dispatcher | Sleep for 4.949714 seconds and try again... (tryings = 53, bot id = 8325362583)
+14:23:59 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:23:59 | WARNING | aiogram.dispatcher | Sleep for 4.903556 seconds and try again... (tryings = 54, bot id = 8325362583)
+14:24:04 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:24:04 | WARNING | aiogram.dispatcher | Sleep for 5.035570 seconds and try again... (tryings = 55, bot id = 8325362583)
+14:24:09 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:24:09 | WARNING | aiogram.dispatcher | Sleep for 4.925581 seconds and try again... (tryings = 56, bot id = 8325362583)
+14:24:14 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:24:14 | WARNING | aiogram.dispatcher | Sleep for 4.851232 seconds and try again... (tryings = 57, bot id = 8325362583)
+14:24:19 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:24:19 | WARNING | aiogram.dispatcher | Sleep for 5.163757 seconds and try again... (tryings = 58, bot id = 8325362583)
+14:24:24 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:24:24 | WARNING | aiogram.dispatcher | Sleep for 5.085168 seconds and try again... (tryings = 59, bot id = 8325362583)
+14:24:30 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:24:30 | WARNING | aiogram.dispatcher | Sleep for 4.895137 seconds and try again... (tryings = 60, bot id = 8325362583)
+14:24:35 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:24:35 | WARNING | aiogram.dispatcher | Sleep for 4.808485 seconds and try again... (tryings = 61, bot id = 8325362583)
+14:24:40 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:24:40 | WARNING | aiogram.dispatcher | Sleep for 5.063090 seconds and try again... (tryings = 62, bot id = 8325362583)
+14:24:45 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:24:45 | WARNING | aiogram.dispatcher | Sleep for 5.036739 seconds and try again... (tryings = 63, bot id = 8325362583)
+14:24:50 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:24:50 | WARNING | aiogram.dispatcher | Sleep for 4.997705 seconds and try again... (tryings = 64, bot id = 8325362583)
+14:24:55 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:24:55 | WARNING | aiogram.dispatcher | Sleep for 5.131087 seconds and try again... (tryings = 65, bot id = 8325362583)
+14:25:00 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:25:00 | WARNING | aiogram.dispatcher | Sleep for 5.034606 seconds and try again... (tryings = 66, bot id = 8325362583)
+14:25:05 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:25:05 | WARNING | aiogram.dispatcher | Sleep for 4.904160 seconds and try again... (tryings = 67, bot id = 8325362583)
+14:25:10 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:25:10 | WARNING | aiogram.dispatcher | Sleep for 4.905565 seconds and try again... (tryings = 68, bot id = 8325362583)
+14:25:15 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:25:15 | WARNING | aiogram.dispatcher | Sleep for 5.169117 seconds and try again... (tryings = 69, bot id = 8325362583)
+14:25:20 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:25:20 | WARNING | aiogram.dispatcher | Sleep for 4.949793 seconds and try again... (tryings = 70, bot id = 8325362583)
+14:25:25 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:25:25 | WARNING | aiogram.dispatcher | Sleep for 5.054659 seconds and try again... (tryings = 71, bot id = 8325362583)
+14:25:30 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:25:30 | WARNING | aiogram.dispatcher | Sleep for 4.964225 seconds and try again... (tryings = 72, bot id = 8325362583)
+14:25:35 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:25:35 | WARNING | aiogram.dispatcher | Sleep for 4.978018 seconds and try again... (tryings = 73, bot id = 8325362583)
+14:25:40 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:25:40 | WARNING | aiogram.dispatcher | Sleep for 4.975480 seconds and try again... (tryings = 74, bot id = 8325362583)
+14:25:45 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:25:45 | WARNING | aiogram.dispatcher | Sleep for 4.842159 seconds and try again... (tryings = 75, bot id = 8325362583)
+14:25:50 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:25:50 | WARNING | aiogram.dispatcher | Sleep for 4.878694 seconds and try again... (tryings = 76, bot id = 8325362583)
+14:25:55 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:25:55 | WARNING | aiogram.dispatcher | Sleep for 4.785966 seconds and try again... (tryings = 77, bot id = 8325362583)
+14:26:00 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:26:00 | WARNING | aiogram.dispatcher | Sleep for 4.892606 seconds and try again... (tryings = 78, bot id = 8325362583)
+14:26:04 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:26:04 | WARNING | aiogram.dispatcher | Sleep for 5.027269 seconds and try again... (tryings = 79, bot id = 8325362583)
+14:26:10 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:26:10 | WARNING | aiogram.dispatcher | Sleep for 4.851372 seconds and try again... (tryings = 80, bot id = 8325362583)
+14:26:14 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:26:14 | WARNING | aiogram.dispatcher | Sleep for 4.979602 seconds and try again... (tryings = 81, bot id = 8325362583)
+14:26:19 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:26:19 | WARNING | aiogram.dispatcher | Sleep for 4.963636 seconds and try again... (tryings = 82, bot id = 8325362583)
+14:26:24 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:26:24 | WARNING | aiogram.dispatcher | Sleep for 5.122888 seconds and try again... (tryings = 83, bot id = 8325362583)
+14:26:30 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:26:30 | WARNING | aiogram.dispatcher | Sleep for 4.998679 seconds and try again... (tryings = 84, bot id = 8325362583)
+14:26:35 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:26:35 | WARNING | aiogram.dispatcher | Sleep for 5.030764 seconds and try again... (tryings = 85, bot id = 8325362583)
+14:26:40 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:26:40 | WARNING | aiogram.dispatcher | Sleep for 4.983317 seconds and try again... (tryings = 86, bot id = 8325362583)
+14:26:45 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:26:45 | WARNING | aiogram.dispatcher | Sleep for 4.963291 seconds and try again... (tryings = 87, bot id = 8325362583)
+14:26:50 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:26:50 | WARNING | aiogram.dispatcher | Sleep for 4.901066 seconds and try again... (tryings = 88, bot id = 8325362583)
+14:26:55 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:26:55 | WARNING | aiogram.dispatcher | Sleep for 5.005388 seconds and try again... (tryings = 89, bot id = 8325362583)
+14:27:00 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:27:00 | WARNING | aiogram.dispatcher | Sleep for 4.895019 seconds and try again... (tryings = 90, bot id = 8325362583)
+14:27:05 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:27:05 | WARNING | aiogram.dispatcher | Sleep for 5.215381 seconds and try again... (tryings = 91, bot id = 8325362583)
+14:27:10 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:27:10 | WARNING | aiogram.dispatcher | Sleep for 5.129846 seconds and try again... (tryings = 92, bot id = 8325362583)
+14:27:15 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:27:15 | WARNING | aiogram.dispatcher | Sleep for 5.026079 seconds and try again... (tryings = 93, bot id = 8325362583)
+14:27:20 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:27:20 | WARNING | aiogram.dispatcher | Sleep for 5.118876 seconds and try again... (tryings = 94, bot id = 8325362583)
+14:27:25 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:27:25 | WARNING | aiogram.dispatcher | Sleep for 4.856515 seconds and try again... (tryings = 95, bot id = 8325362583)
+14:27:30 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:27:30 | WARNING | aiogram.dispatcher | Sleep for 4.931030 seconds and try again... (tryings = 96, bot id = 8325362583)
+14:27:35 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:27:35 | WARNING | aiogram.dispatcher | Sleep for 5.040009 seconds and try again... (tryings = 97, bot id = 8325362583)
+14:27:40 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:27:40 | WARNING | aiogram.dispatcher | Sleep for 4.854885 seconds and try again... (tryings = 98, bot id = 8325362583)
+14:27:45 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:27:45 | WARNING | aiogram.dispatcher | Sleep for 4.806831 seconds and try again... (tryings = 99, bot id = 8325362583)
+14:27:50 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:27:50 | WARNING | aiogram.dispatcher | Sleep for 4.982837 seconds and try again... (tryings = 100, bot id = 8325362583)
+14:27:55 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:27:55 | WARNING | aiogram.dispatcher | Sleep for 4.923213 seconds and try again... (tryings = 101, bot id = 8325362583)
+14:28:00 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:28:00 | WARNING | aiogram.dispatcher | Sleep for 4.844984 seconds and try again... (tryings = 102, bot id = 8325362583)
+14:28:04 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:28:04 | WARNING | aiogram.dispatcher | Sleep for 4.906025 seconds and try again... (tryings = 103, bot id = 8325362583)
+14:28:09 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:28:09 | WARNING | aiogram.dispatcher | Sleep for 4.683446 seconds and try again... (tryings = 104, bot id = 8325362583)
+14:28:14 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:28:14 | WARNING | aiogram.dispatcher | Sleep for 5.013615 seconds and try again... (tryings = 105, bot id = 8325362583)
+14:28:19 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:28:19 | WARNING | aiogram.dispatcher | Sleep for 5.046577 seconds and try again... (tryings = 106, bot id = 8325362583)
+14:28:24 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:28:24 | WARNING | aiogram.dispatcher | Sleep for 5.044063 seconds and try again... (tryings = 107, bot id = 8325362583)
+14:28:29 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:28:29 | WARNING | aiogram.dispatcher | Sleep for 4.876783 seconds and try again... (tryings = 108, bot id = 8325362583)
+14:28:34 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:28:34 | WARNING | aiogram.dispatcher | Sleep for 4.925390 seconds and try again... (tryings = 109, bot id = 8325362583)
+14:28:39 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:28:39 | WARNING | aiogram.dispatcher | Sleep for 4.860755 seconds and try again... (tryings = 110, bot id = 8325362583)
+14:28:44 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:28:44 | WARNING | aiogram.dispatcher | Sleep for 4.957217 seconds and try again... (tryings = 111, bot id = 8325362583)
+14:28:49 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:28:49 | WARNING | aiogram.dispatcher | Sleep for 5.272460 seconds and try again... (tryings = 112, bot id = 8325362583)
+14:28:54 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:28:54 | WARNING | aiogram.dispatcher | Sleep for 4.961496 seconds and try again... (tryings = 113, bot id = 8325362583)
+14:29:00 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:29:00 | WARNING | aiogram.dispatcher | Sleep for 4.999314 seconds and try again... (tryings = 114, bot id = 8325362583)
+14:29:05 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:29:05 | WARNING | aiogram.dispatcher | Sleep for 4.922536 seconds and try again... (tryings = 115, bot id = 8325362583)
+14:29:10 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:29:10 | WARNING | aiogram.dispatcher | Sleep for 4.903729 seconds and try again... (tryings = 116, bot id = 8325362583)
+14:29:15 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:29:15 | WARNING | aiogram.dispatcher | Sleep for 5.177617 seconds and try again... (tryings = 117, bot id = 8325362583)
+14:29:20 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:29:20 | WARNING | aiogram.dispatcher | Sleep for 5.040882 seconds and try again... (tryings = 118, bot id = 8325362583)
+14:29:25 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:29:25 | WARNING | aiogram.dispatcher | Sleep for 5.043659 seconds and try again... (tryings = 119, bot id = 8325362583)
+14:29:30 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:29:30 | WARNING | aiogram.dispatcher | Sleep for 5.101036 seconds and try again... (tryings = 120, bot id = 8325362583)
+14:29:35 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:29:35 | WARNING | aiogram.dispatcher | Sleep for 5.102128 seconds and try again... (tryings = 121, bot id = 8325362583)
+14:29:40 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:29:40 | WARNING | aiogram.dispatcher | Sleep for 5.037260 seconds and try again... (tryings = 122, bot id = 8325362583)
+14:29:45 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:29:45 | WARNING | aiogram.dispatcher | Sleep for 4.959302 seconds and try again... (tryings = 123, bot id = 8325362583)
+14:29:50 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:29:50 | WARNING | aiogram.dispatcher | Sleep for 4.964505 seconds and try again... (tryings = 124, bot id = 8325362583)
+14:29:55 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:29:55 | WARNING | aiogram.dispatcher | Sleep for 4.975748 seconds and try again... (tryings = 125, bot id = 8325362583)
+14:30:00 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:30:00 | WARNING | aiogram.dispatcher | Sleep for 5.044355 seconds and try again... (tryings = 126, bot id = 8325362583)
+14:30:05 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:30:05 | WARNING | aiogram.dispatcher | Sleep for 4.992464 seconds and try again... (tryings = 127, bot id = 8325362583)
+14:30:10 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:30:10 | WARNING | aiogram.dispatcher | Sleep for 5.111724 seconds and try again... (tryings = 128, bot id = 8325362583)
+14:30:15 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:30:15 | WARNING | aiogram.dispatcher | Sleep for 4.962856 seconds and try again... (tryings = 129, bot id = 8325362583)
+14:30:20 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:30:20 | WARNING | aiogram.dispatcher | Sleep for 4.969199 seconds and try again... (tryings = 130, bot id = 8325362583)
+14:30:25 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:30:25 | WARNING | aiogram.dispatcher | Sleep for 5.123507 seconds and try again... (tryings = 131, bot id = 8325362583)
+14:30:31 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:30:31 | WARNING | aiogram.dispatcher | Sleep for 4.972004 seconds and try again... (tryings = 132, bot id = 8325362583)
+14:30:36 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:30:36 | WARNING | aiogram.dispatcher | Sleep for 4.818319 seconds and try again... (tryings = 133, bot id = 8325362583)
+14:30:40 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:30:40 | WARNING | aiogram.dispatcher | Sleep for 4.941471 seconds and try again... (tryings = 134, bot id = 8325362583)
+14:30:45 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:30:45 | WARNING | aiogram.dispatcher | Sleep for 4.909027 seconds and try again... (tryings = 135, bot id = 8325362583)
+14:30:50 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:30:50 | WARNING | aiogram.dispatcher | Sleep for 4.947186 seconds and try again... (tryings = 136, bot id = 8325362583)
+14:30:55 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:30:55 | WARNING | aiogram.dispatcher | Sleep for 4.980798 seconds and try again... (tryings = 137, bot id = 8325362583)
+14:31:00 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:31:00 | WARNING | aiogram.dispatcher | Sleep for 4.932417 seconds and try again... (tryings = 138, bot id = 8325362583)
+14:31:05 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:31:05 | WARNING | aiogram.dispatcher | Sleep for 4.954065 seconds and try again... (tryings = 139, bot id = 8325362583)
+14:31:10 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:31:10 | WARNING | aiogram.dispatcher | Sleep for 5.113087 seconds and try again... (tryings = 140, bot id = 8325362583)
+14:31:15 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:31:15 | WARNING | aiogram.dispatcher | Sleep for 4.968230 seconds and try again... (tryings = 141, bot id = 8325362583)
+14:31:20 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:31:20 | WARNING | aiogram.dispatcher | Sleep for 4.974788 seconds and try again... (tryings = 142, bot id = 8325362583)
+14:31:25 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:31:25 | WARNING | aiogram.dispatcher | Sleep for 5.229945 seconds and try again... (tryings = 143, bot id = 8325362583)
+14:31:31 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:31:31 | WARNING | aiogram.dispatcher | Sleep for 4.990362 seconds and try again... (tryings = 144, bot id = 8325362583)
+14:31:36 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:31:36 | WARNING | aiogram.dispatcher | Sleep for 4.902447 seconds and try again... (tryings = 145, bot id = 8325362583)
+14:31:41 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:31:41 | WARNING | aiogram.dispatcher | Sleep for 4.865311 seconds and try again... (tryings = 146, bot id = 8325362583)
+14:31:46 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:31:46 | WARNING | aiogram.dispatcher | Sleep for 5.067179 seconds and try again... (tryings = 147, bot id = 8325362583)
+14:31:51 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:31:51 | WARNING | aiogram.dispatcher | Sleep for 5.079957 seconds and try again... (tryings = 148, bot id = 8325362583)
+14:31:56 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:31:56 | WARNING | aiogram.dispatcher | Sleep for 5.041963 seconds and try again... (tryings = 149, bot id = 8325362583)
+14:32:01 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:32:01 | WARNING | aiogram.dispatcher | Sleep for 4.905874 seconds and try again... (tryings = 150, bot id = 8325362583)
+14:32:06 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:32:06 | WARNING | aiogram.dispatcher | Sleep for 4.892721 seconds and try again... (tryings = 151, bot id = 8325362583)
+14:32:11 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:32:11 | WARNING | aiogram.dispatcher | Sleep for 5.071034 seconds and try again... (tryings = 152, bot id = 8325362583)
+14:32:16 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:32:16 | WARNING | aiogram.dispatcher | Sleep for 5.189791 seconds and try again... (tryings = 153, bot id = 8325362583)
+14:32:21 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:32:21 | WARNING | aiogram.dispatcher | Sleep for 4.893523 seconds and try again... (tryings = 154, bot id = 8325362583)
+14:32:26 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:32:26 | WARNING | aiogram.dispatcher | Sleep for 4.961796 seconds and try again... (tryings = 155, bot id = 8325362583)
+14:32:31 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:32:31 | WARNING | aiogram.dispatcher | Sleep for 4.958906 seconds and try again... (tryings = 156, bot id = 8325362583)
+14:32:36 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:32:36 | WARNING | aiogram.dispatcher | Sleep for 5.139893 seconds and try again... (tryings = 157, bot id = 8325362583)
+14:32:41 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:32:41 | WARNING | aiogram.dispatcher | Sleep for 5.086387 seconds and try again... (tryings = 158, bot id = 8325362583)
+14:32:46 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:32:46 | WARNING | aiogram.dispatcher | Sleep for 5.174846 seconds and try again... (tryings = 159, bot id = 8325362583)
+14:32:52 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:32:52 | WARNING | aiogram.dispatcher | Sleep for 5.002829 seconds and try again... (tryings = 160, bot id = 8325362583)
+14:32:57 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:32:57 | WARNING | aiogram.dispatcher | Sleep for 5.023864 seconds and try again... (tryings = 161, bot id = 8325362583)
+14:33:02 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:33:02 | WARNING | aiogram.dispatcher | Sleep for 5.019005 seconds and try again... (tryings = 162, bot id = 8325362583)
+14:33:07 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:33:07 | WARNING | aiogram.dispatcher | Sleep for 4.840929 seconds and try again... (tryings = 163, bot id = 8325362583)
+14:33:12 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:33:12 | WARNING | aiogram.dispatcher | Sleep for 5.043278 seconds and try again... (tryings = 164, bot id = 8325362583)
+14:33:17 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:33:17 | WARNING | aiogram.dispatcher | Sleep for 4.947248 seconds and try again... (tryings = 165, bot id = 8325362583)
+14:33:22 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:33:22 | WARNING | aiogram.dispatcher | Sleep for 4.996074 seconds and try again... (tryings = 166, bot id = 8325362583)
+14:33:27 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:33:27 | WARNING | aiogram.dispatcher | Sleep for 4.976088 seconds and try again... (tryings = 167, bot id = 8325362583)
+14:33:32 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:33:32 | WARNING | aiogram.dispatcher | Sleep for 4.961373 seconds and try again... (tryings = 168, bot id = 8325362583)
+14:33:37 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:33:37 | WARNING | aiogram.dispatcher | Sleep for 4.920901 seconds and try again... (tryings = 169, bot id = 8325362583)
+14:33:42 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:33:42 | WARNING | aiogram.dispatcher | Sleep for 5.013356 seconds and try again... (tryings = 170, bot id = 8325362583)
+14:33:47 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:33:47 | WARNING | aiogram.dispatcher | Sleep for 4.822183 seconds and try again... (tryings = 171, bot id = 8325362583)
+14:33:51 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:33:51 | WARNING | aiogram.dispatcher | Sleep for 5.041933 seconds and try again... (tryings = 172, bot id = 8325362583)
+14:33:56 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:33:56 | WARNING | aiogram.dispatcher | Sleep for 4.802078 seconds and try again... (tryings = 173, bot id = 8325362583)
+14:34:01 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:34:01 | WARNING | aiogram.dispatcher | Sleep for 5.027831 seconds and try again... (tryings = 174, bot id = 8325362583)
+14:34:06 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:34:06 | WARNING | aiogram.dispatcher | Sleep for 4.875321 seconds and try again... (tryings = 175, bot id = 8325362583)
+14:34:11 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:34:11 | WARNING | aiogram.dispatcher | Sleep for 5.026163 seconds and try again... (tryings = 176, bot id = 8325362583)
+14:34:16 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:34:16 | WARNING | aiogram.dispatcher | Sleep for 4.961411 seconds and try again... (tryings = 177, bot id = 8325362583)
+14:34:21 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:34:21 | WARNING | aiogram.dispatcher | Sleep for 5.062152 seconds and try again... (tryings = 178, bot id = 8325362583)
+14:34:26 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:34:26 | WARNING | aiogram.dispatcher | Sleep for 4.919054 seconds and try again... (tryings = 179, bot id = 8325362583)
+14:34:31 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:34:31 | WARNING | aiogram.dispatcher | Sleep for 5.129367 seconds and try again... (tryings = 180, bot id = 8325362583)
+14:34:37 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:34:37 | WARNING | aiogram.dispatcher | Sleep for 4.945348 seconds and try again... (tryings = 181, bot id = 8325362583)
+14:34:42 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:34:42 | WARNING | aiogram.dispatcher | Sleep for 4.980588 seconds and try again... (tryings = 182, bot id = 8325362583)
+14:34:47 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:34:47 | WARNING | aiogram.dispatcher | Sleep for 4.837370 seconds and try again... (tryings = 183, bot id = 8325362583)
+14:34:51 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:34:51 | WARNING | aiogram.dispatcher | Sleep for 5.021110 seconds and try again... (tryings = 184, bot id = 8325362583)
+14:34:57 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:34:57 | WARNING | aiogram.dispatcher | Sleep for 4.932296 seconds and try again... (tryings = 185, bot id = 8325362583)
+14:35:02 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:35:02 | WARNING | aiogram.dispatcher | Sleep for 5.137631 seconds and try again... (tryings = 186, bot id = 8325362583)
+14:35:07 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:35:07 | WARNING | aiogram.dispatcher | Sleep for 5.151409 seconds and try again... (tryings = 187, bot id = 8325362583)
+14:35:12 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:35:12 | WARNING | aiogram.dispatcher | Sleep for 5.106285 seconds and try again... (tryings = 188, bot id = 8325362583)
+14:35:17 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:35:17 | WARNING | aiogram.dispatcher | Sleep for 4.937145 seconds and try again... (tryings = 189, bot id = 8325362583)
+14:35:22 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:35:22 | WARNING | aiogram.dispatcher | Sleep for 5.001961 seconds and try again... (tryings = 190, bot id = 8325362583)
+14:35:27 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:35:27 | WARNING | aiogram.dispatcher | Sleep for 5.024089 seconds and try again... (tryings = 191, bot id = 8325362583)
+14:35:32 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:35:32 | WARNING | aiogram.dispatcher | Sleep for 5.044876 seconds and try again... (tryings = 192, bot id = 8325362583)
+14:35:37 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:35:37 | WARNING | aiogram.dispatcher | Sleep for 4.998198 seconds and try again... (tryings = 193, bot id = 8325362583)
+14:35:42 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:35:42 | WARNING | aiogram.dispatcher | Sleep for 5.049055 seconds and try again... (tryings = 194, bot id = 8325362583)
+14:35:48 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:35:48 | WARNING | aiogram.dispatcher | Sleep for 5.021666 seconds and try again... (tryings = 195, bot id = 8325362583)
+14:35:53 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:35:53 | WARNING | aiogram.dispatcher | Sleep for 5.108412 seconds and try again... (tryings = 196, bot id = 8325362583)
+14:35:58 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+14:35:58 | WARNING | aiogram.dispatcher | Sleep for 5.014687 seconds and try again... (tryings = 197, bot id = 8325362583)
+14:36:05 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Подключение к сети было разорвано локальной системой]
+14:36:05 | WARNING | aiogram.dispatcher | Sleep for 5.005648 seconds and try again... (tryings = 198, bot id = 8325362583)
+14:36:21 | INFO | aiogram.dispatcher | Connection established (tryings = 199, bot id = 8325362583)
+14:54:28 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+14:54:28 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8325362583)
+14:54:29 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:54:29 | WARNING | aiogram.dispatcher | Sleep for 1.330723 seconds and try again... (tryings = 1, bot id = 8325362583)
+14:54:30 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:54:30 | WARNING | aiogram.dispatcher | Sleep for 1.742126 seconds and try again... (tryings = 2, bot id = 8325362583)
+14:54:32 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:54:32 | WARNING | aiogram.dispatcher | Sleep for 2.156659 seconds and try again... (tryings = 3, bot id = 8325362583)
+14:54:35 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:54:35 | WARNING | aiogram.dispatcher | Sleep for 2.844892 seconds and try again... (tryings = 4, bot id = 8325362583)
+14:54:37 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:54:37 | WARNING | aiogram.dispatcher | Sleep for 3.845511 seconds and try again... (tryings = 5, bot id = 8325362583)
+14:54:41 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:54:41 | WARNING | aiogram.dispatcher | Sleep for 5.094380 seconds and try again... (tryings = 6, bot id = 8325362583)
+14:54:46 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:54:46 | WARNING | aiogram.dispatcher | Sleep for 5.116477 seconds and try again... (tryings = 7, bot id = 8325362583)
+14:54:52 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:54:52 | WARNING | aiogram.dispatcher | Sleep for 4.964925 seconds and try again... (tryings = 8, bot id = 8325362583)
+14:54:57 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:54:57 | WARNING | aiogram.dispatcher | Sleep for 4.902277 seconds and try again... (tryings = 9, bot id = 8325362583)
+14:55:02 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:55:02 | WARNING | aiogram.dispatcher | Sleep for 5.016006 seconds and try again... (tryings = 10, bot id = 8325362583)
+14:55:07 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:55:07 | WARNING | aiogram.dispatcher | Sleep for 5.226145 seconds and try again... (tryings = 11, bot id = 8325362583)
+14:55:12 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:55:12 | WARNING | aiogram.dispatcher | Sleep for 5.089756 seconds and try again... (tryings = 12, bot id = 8325362583)
+14:55:17 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:55:17 | WARNING | aiogram.dispatcher | Sleep for 5.036561 seconds and try again... (tryings = 13, bot id = 8325362583)
+14:55:22 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:55:22 | WARNING | aiogram.dispatcher | Sleep for 5.005841 seconds and try again... (tryings = 14, bot id = 8325362583)
+14:55:27 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:55:27 | WARNING | aiogram.dispatcher | Sleep for 4.785857 seconds and try again... (tryings = 15, bot id = 8325362583)
+14:55:32 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:55:32 | WARNING | aiogram.dispatcher | Sleep for 5.132712 seconds and try again... (tryings = 16, bot id = 8325362583)
+14:55:37 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:55:37 | WARNING | aiogram.dispatcher | Sleep for 4.925557 seconds and try again... (tryings = 17, bot id = 8325362583)
+14:55:42 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:55:42 | WARNING | aiogram.dispatcher | Sleep for 5.013905 seconds and try again... (tryings = 18, bot id = 8325362583)
+14:55:47 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:55:47 | WARNING | aiogram.dispatcher | Sleep for 5.087180 seconds and try again... (tryings = 19, bot id = 8325362583)
+14:55:52 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:55:52 | WARNING | aiogram.dispatcher | Sleep for 4.894819 seconds and try again... (tryings = 20, bot id = 8325362583)
+14:55:57 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:55:57 | WARNING | aiogram.dispatcher | Sleep for 4.819226 seconds and try again... (tryings = 21, bot id = 8325362583)
+14:56:02 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:56:02 | WARNING | aiogram.dispatcher | Sleep for 4.900310 seconds and try again... (tryings = 22, bot id = 8325362583)
+14:56:07 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:56:07 | WARNING | aiogram.dispatcher | Sleep for 5.000584 seconds and try again... (tryings = 23, bot id = 8325362583)
+14:56:12 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:56:12 | WARNING | aiogram.dispatcher | Sleep for 5.091568 seconds and try again... (tryings = 24, bot id = 8325362583)
+14:56:17 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:56:17 | WARNING | aiogram.dispatcher | Sleep for 5.088566 seconds and try again... (tryings = 25, bot id = 8325362583)
+14:56:22 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:56:22 | WARNING | aiogram.dispatcher | Sleep for 4.778544 seconds and try again... (tryings = 26, bot id = 8325362583)
+14:56:27 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:56:27 | WARNING | aiogram.dispatcher | Sleep for 4.897762 seconds and try again... (tryings = 27, bot id = 8325362583)
+14:56:32 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:56:32 | WARNING | aiogram.dispatcher | Sleep for 5.044332 seconds and try again... (tryings = 28, bot id = 8325362583)
+14:56:37 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+14:56:37 | WARNING | aiogram.dispatcher | Sleep for 4.968301 seconds and try again... (tryings = 29, bot id = 8325362583)
+14:57:51 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+14:57:51 | WARNING | aiogram.dispatcher | Sleep for 4.857905 seconds and try again... (tryings = 30, bot id = 8325362583)
+14:58:09 | INFO | aiogram.dispatcher | Connection established (tryings = 31, bot id = 8325362583)
+15:12:54 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] Подключение к сети было разорвано локальной системой
+15:12:54 | WARNING | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8325362583)
+15:13:05 | INFO | aiogram.dispatcher | Connection established (tryings = 1, bot id = 8325362583)
+15:38:37 | INFO | tortoise | Tortoise-ORM shutdown
+15:38:37 | INFO | tortoise | Tortoise-ORM shutdown
+15:38:39 | INFO | aiogram.dispatcher | Polling stopped
+15:38:40 | INFO | aiogram.dispatcher | Polling stopped for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+15:38:40 | INFO | __main__ | ⏹ Tizim to'xtatildi
+08:53:48 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+08:57:45 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+09:00:42 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+09:00:44 | INFO | app.api.main | Serving frontend from: C:\Users\User\Documents\all\frontend\dist
+09:00:44 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+09:00:45 | INFO | tortoise | Tortoise-ORM started, {'default': <tortoise.backends.sqlite.client.SqliteClient object at 0x0000023E8C96DD00>}, {'models': {'Analytics': <class 'app.models.analytics.Analytics'>, 'Attendance': <class 'app.models.child.Attendance'>, 'Child': <class 'app.models.child.Child'>, 'Club': <class 'app.models.club.Club'>, 'Enrollment': <class 'app.models.child.Enrollment'>, 'Payment': <class 'app.models.payment.Payment'>, 'SubstituteRequest': <class 'app.models.club.SubstituteRequest'>, 'User': <class 'app.models.user.User'>}}
+09:00:45 | INFO | tortoise | Tortoise-ORM generating schema
+09:00:45 | WARNING | __main__ | ⚠️ Tortoise ORM init xatosi (bu normal): Cannot operate on a closed database.
+09:00:49 | INFO | __main__ | ✅ Database (JSON) yuklandi
+09:00:55 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+09:00:55 | INFO | apscheduler.scheduler | Added job "🔔 Dars eslatmalari" to job store "default"
+09:00:55 | INFO | apscheduler.scheduler | Scheduler started
+09:00:55 | INFO | app.services.scheduler | ✅ Scheduler ishga tushdi
+09:00:55 | INFO | __main__ | ✅ Scheduler ishga tushdi
+09:00:55 | INFO | __main__ | 🚀 Bot polling boshlandi!
+09:00:55 | INFO | aiogram.dispatcher | Start polling
+09:00:55 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+09:00:56 | INFO | aiogram.event | Update id=105519255 is handled. Duration 453 ms by bot id=8325362583
+09:00:56 | INFO | aiogram.event | Update id=105519254 is handled. Duration 469 ms by bot id=8325362583
+09:02:46 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+09:02:48 | INFO | app.api.main | Serving frontend from: C:\Users\User\Documents\all\frontend\dist
+09:02:48 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+09:02:48 | WARNING | __main__ | ⚠️ Tortoise ORM init xatosi (bu normal): Cannot operate on a closed database.
+09:02:50 | INFO | __main__ | ✅ Database (JSON) yuklandi
+09:02:50 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+09:02:50 | INFO | apscheduler.scheduler | Added job "🔔 Dars eslatmalari" to job store "default"
+09:02:50 | INFO | apscheduler.scheduler | Scheduler started
+09:02:50 | INFO | app.services.scheduler | ✅ Scheduler ishga tushdi
+09:02:50 | INFO | __main__ | ✅ Scheduler ishga tushdi
+09:02:50 | INFO | __main__ | 🚀 Bot polling boshlandi!
+09:02:50 | INFO | aiogram.dispatcher | Start polling
+09:02:50 | INFO | tortoise | Tortoise-ORM started, {'default': <tortoise.backends.sqlite.client.SqliteClient object at 0x0000024AFA0914C0>}, {'models': {'Analytics': <class 'app.models.analytics.Analytics'>, 'Attendance': <class 'app.models.child.Attendance'>, 'Child': <class 'app.models.child.Child'>, 'Club': <class 'app.models.club.Club'>, 'Enrollment': <class 'app.models.child.Enrollment'>, 'Payment': <class 'app.models.payment.Payment'>, 'SubstituteRequest': <class 'app.models.club.SubstituteRequest'>, 'User': <class 'app.models.user.User'>}}
+09:02:50 | INFO | tortoise | Tortoise-ORM generating schema
+09:02:51 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+09:04:05 | INFO | __main__ | 🤖 Bot ishga tushirilmoqda...
+09:04:07 | INFO | app.api.main | Serving frontend from: C:\Users\User\Documents\all\frontend\dist
+09:04:07 | INFO | __main__ | 🌐 Admin Panel: http://localhost:8000
+09:04:07 | WARNING | __main__ | ⚠️ Tortoise ORM init xatosi (bu normal): Cannot operate on a closed database.
+09:04:10 | INFO | __main__ | ✅ Database (JSON) yuklandi
+09:04:10 | INFO | apscheduler.scheduler | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+09:04:10 | INFO | apscheduler.scheduler | Added job "🔔 Dars eslatmalari" to job store "default"
+09:04:10 | INFO | apscheduler.scheduler | Scheduler started
+09:04:10 | INFO | app.services.scheduler | ✅ Scheduler ishga tushdi
+09:04:10 | INFO | __main__ | ✅ Scheduler ishga tushdi
+09:04:10 | INFO | __main__ | 🚀 Bot polling boshlandi!
+09:04:10 | INFO | aiogram.dispatcher | Start polling
+09:04:10 | INFO | tortoise | Tortoise-ORM started, {'default': <tortoise.backends.sqlite.client.SqliteClient object at 0x0000019A1CD86690>}, {'models': {'Analytics': <class 'app.models.analytics.Analytics'>, 'Attendance': <class 'app.models.child.Attendance'>, 'Child': <class 'app.models.child.Child'>, 'Club': <class 'app.models.club.Club'>, 'Enrollment': <class 'app.models.child.Enrollment'>, 'Payment': <class 'app.models.payment.Payment'>, 'SubstituteRequest': <class 'app.models.club.SubstituteRequest'>, 'User': <class 'app.models.user.User'>}}
+09:04:10 | INFO | tortoise | Tortoise-ORM generating schema
+09:04:10 | INFO | aiogram.dispatcher | Run polling for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+09:05:00 | INFO | apscheduler.executors.default | Running job "🔔 Dars eslatmalari (trigger: cron[minute='*/5'], next run at: 2026-02-28 09:10:00 +05)" (scheduled at 2026-02-28 09:05:00+05:00)
+09:05:00 | INFO | apscheduler.executors.default | Job "🔔 Dars eslatmalari (trigger: cron[minute='*/5'], next run at: 2026-02-28 09:10:00 +05)" executed successfully
+09:07:14 | INFO | aiogram.event | Update id=105519256 is handled. Duration 953 ms by bot id=8325362583
+09:07:15 | INFO | aiogram.event | Update id=105519257 is not handled. Duration 61 ms by bot id=8325362583
+09:07:18 | INFO | aiogram.event | Update id=105519258 is not handled. Duration 32 ms by bot id=8325362583
+09:07:19 | INFO | aiogram.event | Update id=105519259 is not handled. Duration 32 ms by bot id=8325362583
+09:07:20 | INFO | aiogram.event | Update id=105519260 is not handled. Duration 31 ms by bot id=8325362583
+09:07:21 | INFO | aiogram.event | Update id=105519261 is not handled. Duration 45 ms by bot id=8325362583
+09:07:21 | INFO | aiogram.event | Update id=105519262 is not handled. Duration 32 ms by bot id=8325362583
+09:07:29 | INFO | aiogram.event | Update id=105519263 is handled. Duration 327 ms by bot id=8325362583
+09:07:31 | INFO | aiogram.event | Update id=105519264 is not handled. Duration 16 ms by bot id=8325362583
+09:07:33 | INFO | aiogram.event | Update id=105519265 is not handled. Duration 16 ms by bot id=8325362583
+09:07:37 | INFO | aiogram.event | Update id=105519266 is handled. Duration 141 ms by bot id=8325362583
+09:07:50 | INFO | aiogram.event | Update id=105519267 is handled. Duration 9937 ms by bot id=8325362583
+09:10:00 | INFO | apscheduler.executors.default | Running job "🔔 Dars eslatmalari (trigger: cron[minute='*/5'], next run at: 2026-02-28 09:15:00 +05)" (scheduled at 2026-02-28 09:10:00+05:00)
+09:10:00 | INFO | apscheduler.executors.default | Job "🔔 Dars eslatmalari (trigger: cron[minute='*/5'], next run at: 2026-02-28 09:15:00 +05)" executed successfully
+09:15:00 | INFO | apscheduler.executors.default | Running job "🔔 Dars eslatmalari (trigger: cron[minute='*/5'], next run at: 2026-02-28 09:20:00 +05)" (scheduled at 2026-02-28 09:15:00+05:00)
+09:15:00 | INFO | apscheduler.executors.default | Job "🔔 Dars eslatmalari (trigger: cron[minute='*/5'], next run at: 2026-02-28 09:20:00 +05)" executed successfully
+09:20:00 | INFO | apscheduler.executors.default | Running job "🔔 Dars eslatmalari (trigger: cron[minute='*/5'], next run at: 2026-02-28 09:25:00 +05)" (scheduled at 2026-02-28 09:20:00+05:00)
+09:20:00 | INFO | apscheduler.executors.default | Job "🔔 Dars eslatmalari (trigger: cron[minute='*/5'], next run at: 2026-02-28 09:25:00 +05)" executed successfully
+09:21:29 | INFO | tortoise | Tortoise-ORM shutdown
+09:21:30 | INFO | aiogram.dispatcher | Polling stopped
+09:21:30 | INFO | aiogram.dispatcher | Polling stopped for bot @bulungur_bogcha_bot id=8325362583 - "Bulung'ur tuman davlat maktabgacha ta'lim tashkiloti"
+09:21:30 | INFO | __main__ | 🛑 Tizim to'xtatildi

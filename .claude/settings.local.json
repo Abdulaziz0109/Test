@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile backend/app/api/routers/children.py)",
+      "Bash(python -m py_compile backend/app/models/observation.py backend/app/models/teacher_payment.py backend/app/models/extra_service.py backend/app/models/complaint.py backend/app/models/knowledge_base_entry.py backend/app/models/system_settings.py backend/app/models/__init__.py)",
+      "Bash(python -m py_compile backend/app/api/routers/complaints.py backend/app/api/routers/extra_services.py backend/app/api/routers/teacher_payments.py backend/app/api/routers/observations.py backend/app/api/routers/knowledge_base.py backend/app/api/routers/auth.py backend/app/api/main.py)",
+      "Bash(python -m py_compile backend/app/bot/handlers/observation.py backend/app/bot/handlers/extra_service.py backend/app/bot/handlers/complaint.py backend/app/bot/handlers/child_profile.py backend/app/bot/main.py)"
+    ]
+  }
+}

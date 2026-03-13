@@ -1,0 +1,2254 @@
+SmartDMTT uchun MASTER SYSTEM BLUEPRINT
+
+unda bo‘ladi:
+
+barcha modul
+
+barcha jadval
+
+barcha rol
+
+barcha menyu
+
+barcha jarayon
+
+barcha API
+
+Bu butun platformaning bosh miyasi bo‘ladi.
+
+shunday qilaylik
+
+Zo‘r. Unda biz butun platformani qurishdan oldin “MASTER SYSTEM BLUEPRINT” ni yaratamiz. Bu hujjat — tizimning to‘liq ishlash mantig‘i. Keyin siz uni AI IDElarga berib, kodni generatsiya qildirasiz.
+
+Quyida SmartDMTT platformasining boshlang‘ich blueprintini tuzib beraman. Bu hali V1 arxitektura.
+
+1. Platforma maqsadi
+
+SmartDMTT
+
+Davlat bog‘chalarida:
+
+qo‘shimcha to‘garaklar
+
+pullik xizmatlar
+
+davomat
+
+to‘lovlar
+
+hisobotlar
+
+ni MMTB darajasida markazlashgan nazorat qilish.
+
+AI esa:
+
+yordamchi
+
+tahlilchi
+
+nazorat mexanizmi
+
+2. Platforma arxitekturasi
+
+Tizim 4 qismdan iborat bo‘ladi.
+
+1️⃣ Web Platforma
+
+foydalanuvchilar uchun:
+
+direktor
+
+o‘qituvchi
+
+iqtisodchi
+
+administrator
+
+2️⃣ Telegram Bot
+
+ota-onalar uchun.
+
+Funktsiyalar:
+
+to‘garak ko‘rish
+
+yozilish
+
+davomat
+
+to‘lov
+
+bildirishnoma
+
+3️⃣ Payment Gateway
+
+integratsiya:
+
+Click
+
+Payme
+
+Paynet
+
+To‘lovlar gaznachilik hisobiga tushadi.
+
+4️⃣ AI Monitoring
+
+tizimni kuzatadi:
+
+qarzdorlik
+
+davomat
+
+talab
+
+3. Rollar
+
+Platformada 6 ta rol bo‘ladi.
+
+1️⃣ Super Admin
+
+butun tizim.
+
+Huquqlar:
+
+barcha tumanlar
+
+tizim sozlamalari
+
+AI nazorat
+
+2️⃣ MMTB Admin
+
+tuman darajasi.
+
+huquqlar:
+
+bog‘chalarni boshqarish
+
+hisobotlar
+
+statistikalar
+
+3️⃣ Director
+
+bog‘cha direktori.
+
+huquqlar:
+
+to‘garak ochish
+
+o‘qituvchi biriktirish
+
+bolalarni nazorat qilish
+
+4️⃣ Teacher
+
+to‘garak o‘qituvchisi.
+
+huquqlar:
+
+davomat
+
+o‘quvchilar ro‘yxati
+
+jadval
+
+5️⃣ Parent
+
+ota-ona.
+
+huquqlar:
+
+bola profili
+
+to‘garakka yozish
+
+to‘lov qilish
+
+6️⃣ Accountant
+
+moliyaviy nazorat.
+
+4. Platforma modullari
+1️⃣ Kindergarten Management
+
+bog‘chalar bazasi.
+
+Fields:
+
+id
+name
+region
+district
+director_id
+children_count
+2️⃣ Children Registry
+
+bolalar bazasi.
+
+Fields:
+
+id
+name
+birthdate
+parent_phone
+kindergarten_id
+group
+3️⃣ Clubs (To‘garaklar)
+
+Fields:
+
+id
+name
+teacher_id
+price
+capacity
+schedule
+kindergarten_id
+4️⃣ Attendance
+
+davomat.
+
+Fields:
+
+id
+child_id
+club_id
+date
+status
+teacher_id
+
+status:
+
+present
+absent
+excused
+5️⃣ Payment System
+
+Fields:
+
+payment_id
+child_id
+club_id
+amount
+month
+status
+transaction_id
+6️⃣ Unique Payment ID
+
+har bir bola uchun.
+
+format:
+
+BG-2026-000245
+
+yoki
+
+KID394857
+
+ota-ona shu ID bilan to‘laydi.
+
+5. Telegram Bot funksiyalari
+
+bot menyusi:
+
+👶 Mening farzandim
+
+🎨 To‘garaklar
+
+📅 Davomat
+
+💳 To‘lovlar
+
+📊 Hisobot
+
+⚙️ Sozlamalar
+To‘garaklar
+
+ota-ona ko‘radi:
+
+Rasm chizish
+Robototexnika
+Ingliz tili
+Raqs
+Davomat
+
+misol:
+
+Robototexnika
+10 mart – qatnashdi
+11 mart – qatnashdi
+12 mart – kelmadi
+To‘lov
+mart oyi
+
+50 000 so'm
+
+Holat:
+to‘langan
+6. AI Analytics
+
+AI quyilarni tekshiradi.
+
+1️⃣ Davomat pasayishi
+
+agar:
+
+attendance < 60%
+
+AI signal beradi.
+
+2️⃣ Qarzdorlik
+
+agar:
+
+debt > 30%
+
+direktorga ogohlantirish.
+
+3️⃣ Eng mashhur to‘garaklar
+
+AI aytadi:
+
+Robototexnika talab oshmoqda
+7. Statistikalar
+
+MMTB dashboard:
+
+tuman bo‘yicha bolalar
+to‘garakka qatnashuv
+to‘lovlar
+qarzdorlik
+8. Siz aytgan real raqamlar bilan model
+
+Siz aytdingiz:
+
+32 bog‘cha
+180 bola
+
+demak:
+
+5760 bola
+
+agar 20% qatnashsa:
+
+1152 bola
+
+agar o‘rtacha to‘garak:
+
+60 000 so‘m
+
+oyiga:
+
+69 000 000 so‘m
+
+bu katta tizim.
+
+9. Platforma stack (tavsiya)
+
+Backend:
+
+FastAPI
+PostgreSQL
+Redis
+
+Frontend:
+
+React
+NextJS
+
+Bot:
+
+Telegram Bot API
+
+Hosting:
+
+Docker
+VPS
+10. Kelajak
+
+Agar tizim ishlasa:
+
+siz quyini qilishingiz mumkin:
+
+boshqa tumanlarga sotish
+viloyatga chiqarish
+respublika darajasi
+
+Bu SaaS model bo‘ladi.
+
+✅ Keyingi qadam juda muhim.
+
+Biz hali eng muhim narsani qilmaganmiz.
+
+Bu:
+
+PLATFORMA MENYU ARXITEKTURASI
+
+ya’ni:
+
+har bir rol
+har bir menu
+har bir sahifa
+har bir tugma
+
+Bu butun tizimni 3 baravar yaxshilaydi.
+
+Agar xohlasangiz keyingi javobimda:
+
+SmartDMTT platformasining TO‘LIQ ADMIN PANEL STRUCTURE ni chizib beraman.
+
+Bu sizni 90% developer muammosidan qutqaradi.
+
+mayli
+
+Endi SmartDMTT platformasining to‘liq ADMIN PANEL arxitekturasini tuzib chiqamiz. Bu — developerlar uchun UI + funksional xarita. Har bir rol kirganda qaysi menyu, qaysi sahifa, qaysi amallar borligi aniq bo‘ladi.
+
+1. Super Admin Panel
+
+Bu rol butun tizimni boshqaradi.
+
+Dashboard
+
+Ko‘rinadigan statistikalar:
+
+tumanlar soni
+
+bog‘chalar soni
+
+bolalar soni
+
+faol to‘garaklar
+
+to‘lov aylanishi
+
+qarzdorlik
+
+Regions
+
+Tizimni hududlarga bo‘lish.
+
+Menyu:
+
+Regions
+   ├─ Viloyatlar
+   ├─ Tumanlar
+
+Funksiyalar:
+
+viloyat qo‘shish
+
+tuman qo‘shish
+
+tuman admin tayinlash
+
+Kindergartens
+
+Bog‘chalar boshqaruvi.
+
+Sahifa:
+
+Kindergartens
+
+jadval:
+
+| Bog‘cha | Tuman | Direktor | Bolalar | Status |
+
+Funksiyalar:
+
+yangi bog‘cha
+
+direktor tayinlash
+
+aktiv/passiv qilish
+
+Users
+
+Barcha foydalanuvchilar.
+
+jadval:
+
+| Ism | Rol | Bog‘cha | Telefon |
+
+funksiyalar:
+
+user qo‘shish
+
+rol berish
+
+bloklash
+
+AI Monitoring
+
+Tizim monitoringi.
+
+ko‘rsatadi:
+
+qarzdor bog‘chalar
+
+davomat muammolari
+
+shubhali holatlar
+
+Payment Control
+
+To‘lovlarni nazorat qilish.
+
+jadval:
+
+| Sana | Bola | To‘garak | Summa | Status |
+
+status:
+
+paid
+pending
+failed
+2. MMTB Admin Panel
+
+Bu tuman iqtisodchisi (siz kabi).
+
+Dashboard:
+
+ko‘rsatadi:
+
+bog‘chalar
+to‘garaklar
+bolalar
+to‘lovlar
+qarzdorlik
+Kindergartens
+
+tuman ichidagi bog‘chalar.
+
+jadval:
+
+| Bog‘cha | Direktor | Bolalar | To‘garaklar |
+
+Clubs Monitoring
+
+to‘garaklar statistikasi.
+
+| Bog‘cha | To‘garak | O‘qituvchi | Bolalar |
+
+Payments
+
+to‘lovlar.
+
+| Oy | Bog‘cha | To‘langan | Qarzdor |
+
+Reports
+
+hisobotlar:
+
+oylik
+chorak
+yillik
+
+export:
+
+Excel
+PDF
+3. Director Panel
+
+Direktor uchun panel.
+
+Dashboard
+
+ko‘rsatadi:
+
+bolalar
+to‘garaklar
+o‘qituvchilar
+davomat
+to‘lovlar
+Children
+
+bog‘chadagi bolalar.
+
+jadval:
+
+| Ism | Guruh | Ota-ona | To‘garak |
+
+funksiyalar:
+
+bola qo‘shish
+
+ma’lumot yangilash
+
+Clubs
+
+to‘garaklar.
+
+jadval:
+
+| To‘garak | O‘qituvchi | Narx | Bolalar |
+
+funksiyalar:
+
+create club
+edit club
+close club
+Teachers
+
+o‘qituvchilar.
+
+jadval:
+
+| Ism | Telefon | To‘garak |
+
+Attendance Monitor
+
+davomat statistikasi.
+
+grafik:
+
+haftalik
+oylik
+Payment Monitor
+
+to‘lovlar.
+
+jadval:
+
+| Bola | Oy | Summa | Status |
+
+4. Teacher Panel
+
+To‘garak o‘qituvchisi uchun.
+
+My Clubs
+
+o‘qituvchi to‘garaklari.
+
+Students
+
+ro‘yxat.
+
+| Bola | Guruh | Telefon |
+
+Attendance
+
+davomat kiritish.
+
+sahifa:
+
+Bugun
+
+ro‘yxat:
+
+✓ qatnashdi
+✗ kelmadi
+5. Parent (Telegram Bot)
+
+ota-ona uchun.
+
+Bot menyu:
+
+👶 Farzandim
+
+🎨 To‘garaklar
+
+📅 Davomat
+
+💳 To‘lovlar
+
+📊 Hisobot
+Farzandim
+
+profil.
+
+ism
+bog‘cha
+guruh
+to‘garaklar
+To‘garaklar
+
+ro‘yxat.
+
+Robototexnika
+Rasm
+Raqs
+Ingliz tili
+
+tugma:
+
+yozilish
+Davomat
+10 mart – qatnashdi
+11 mart – qatnashdi
+12 mart – kelmadi
+To‘lovlar
+Mart oyi
+
+50 000 so'm
+
+status:
+to‘langan
+6. Unique Payment ID tizimi
+
+Har bir bola uchun ID generatsiya qilinadi.
+
+Masalan:
+
+KDG-0345-2026
+
+yoki
+
+BGCH-582394
+
+ota-ona:
+
+Click
+
+Payme
+
+Paynet
+
+orqali shu ID bilan to‘laydi.
+
+7. AI Helper
+
+AI yordamchi panel.
+
+Direktorga aytadi:
+
+misol:
+
+Robototexnika to‘garagida
+so‘nggi 2 haftada davomat tushdi
+
+yoki:
+
+Ingliz tili to‘garagiga talab oshmoqda
+8. Eng muhim modul (siz o‘ylagan narsa)
+Service Marketplace
+
+faqat to‘garak emas.
+
+kelajakda:
+
+sport
+logoped
+psixolog
+tayyorlov kurslari
+
+ham qo‘shiladi.
+
+9. Siz qilayotgan loyiha aslida
+
+oddiy tizim emas.
+
+Bu:
+
+EdTech + GovTech platforma
+
+agar to‘g‘ri qurilsa butun viloyat ishlatishi mumkin.
+
+Agar xohlasangiz keyingi qadamda men sizga eng muhim texnik narsani chizib beraman:
+
+SMARTDMTT DATABASE ARCHITECTURE
+
+bu yerda:
+
+barcha jadvallar
+
+barcha bog‘lanishlar
+
+barcha ID tizimi
+
+bo‘ladi.
+
+Bu developerlar uchun oltin hujjat hisoblanadi.
+
+mayli
+
+Endi SmartDMTT platformasining DATABASE ARCHITECTURE ni tuzib chiqamiz. Bu — butun tizimning yuragi. Agar database to‘g‘ri loyihalansa, qolgan hamma narsa (API, frontend, bot) ancha oson yoziladi.
+
+Men buni normalizatsiya qilingan relational model sifatida beraman (PostgreSQL uchun mos).
+
+1. Asosiy jadval — Regions
+
+Hududlar strukturasi.
+
+regions
+
+field	type	description
+id	uuid	primary key
+name	text	viloyat
+created_at	timestamp	yaratilgan vaqt
+2. Districts
+
+Tumanlar.
+
+districts
+
+field	type	description
+id	uuid	primary key
+region_id	uuid	regions.id
+name	text	tuman
+created_at	timestamp	vaqt
+3. Kindergartens
+
+Bog‘chalar.
+
+kindergartens
+
+field	type
+id	uuid
+district_id	uuid
+name	text
+address	text
+phone	text
+director_id	uuid
+status	boolean
+created_at	timestamp
+4. Users
+
+Barcha tizim foydalanuvchilari.
+
+users
+
+field	type
+id	uuid
+name	text
+phone	text
+role	text
+kindergarten_id	uuid
+password_hash	text
+status	boolean
+created_at	timestamp
+
+role qiymatlari:
+
+super_admin
+mmtb_admin
+director
+teacher
+accountant
+parent
+5. Parents
+
+Ota-onalar alohida jadval.
+
+parents
+
+field	type
+id	uuid
+user_id	uuid
+telegram_id	bigint
+phone	text
+created_at	timestamp
+6. Children
+
+Bolalar registry.
+
+children
+
+field	type
+id	uuid
+kindergarten_id	uuid
+parent_id	uuid
+name	text
+birthdate	date
+group_name	text
+payment_code	text
+created_at	timestamp
+
+payment_code:
+
+BG-2026-000345
+7. Clubs (To‘garaklar)
+
+clubs
+
+field	type
+id	uuid
+kindergarten_id	uuid
+name	text
+description	text
+price	numeric
+capacity	integer
+teacher_id	uuid
+status	boolean
+created_at	timestamp
+8. Club Enrollment
+
+Bola qaysi to‘garakka yozilgan.
+
+club_enrollments
+
+field	type
+id	uuid
+club_id	uuid
+child_id	uuid
+start_date	date
+status	text
+created_at	timestamp
+
+status:
+
+active
+left
+completed
+9. Attendance
+
+Davomat.
+
+attendance
+
+field	type
+id	uuid
+club_id	uuid
+child_id	uuid
+teacher_id	uuid
+date	date
+status	text
+created_at	timestamp
+
+status:
+
+present
+absent
+excused
+10. Payments
+
+To‘lovlar.
+
+payments
+
+field	type
+id	uuid
+child_id	uuid
+club_id	uuid
+month	text
+amount	numeric
+status	text
+transaction_id	text
+created_at	timestamp
+
+status:
+
+pending
+paid
+failed
+11. Transactions
+
+To‘lov gateway loglari.
+
+transactions
+
+field	type
+id	uuid
+payment_id	uuid
+provider	text
+amount	numeric
+external_id	text
+status	text
+created_at	timestamp
+
+provider:
+
+click
+payme
+paynet
+12. Notifications
+
+Xabarlar.
+
+notifications
+
+field	type
+id	uuid
+user_id	uuid
+title	text
+message	text
+read	boolean
+created_at	timestamp
+13. AI Logs
+
+AI monitoring.
+
+ai_logs
+
+field	type
+id	uuid
+type	text
+message	text
+level	text
+created_at	timestamp
+
+type:
+
+attendance_alert
+payment_risk
+demand_prediction
+14. Audit Logs
+
+Harakatlar tarixi.
+
+audit_logs
+
+field	type
+id	uuid
+user_id	uuid
+action	text
+entity	text
+entity_id	uuid
+created_at	timestamp
+15. Jadval bog‘lanishlari
+
+Tizim relational diagram:
+
+region
+  ↓
+district
+  ↓
+kindergarten
+  ↓
+users
+  ↓
+clubs
+  ↓
+club_enrollments
+  ↓
+attendance
+16. Payment flow
+
+Jarayon:
+
+parent
+   ↓
+telegram bot
+   ↓
+payment provider
+   ↓
+transactions
+   ↓
+payments
+   ↓
+treasury account
+
+Integratsiya:
+
+Click
+
+Payme
+
+Paynet
+
+17. Scale hisob
+
+Siz aytgansiz:
+
+32 bog‘cha
+180 bola
+
+demak:
+
+5760 bola
+
+agar 3 ta to‘garak bo‘lsa:
+
+17000 enrollment
+
+database uchun juda kichik load.
+
+18. Keyingi juda muhim qadam
+
+Biz hali eng kritik modulni qilmaganmiz.
+
+Bu siz aytgan:
+
+UNIQUE PAYMENT ID SYSTEM
+
+ya’ni:
+
+bola
+↓
+ID generatsiya
+↓
+click/payme/paynet
+↓
+avtomatik moslash
+
+Agar xohlasangiz keyingi javobimda men sizga 100% ishlaydigan PAYMENT ARCHITECTURE ni chizib beraman.
+
+Bu qism butun loyihaning eng qimmat qismi.
+
+mayli
+
+Endi siz aytgan eng kritik qism — UNIQUE PAYMENT ID va to‘lov arxitekturasini to‘liq rejalashtiramiz. Bu modul ishlasa, tizim real iqtisodiy ishlaydigan platformaga aylanadi.
+
+1. To‘lov tizimining asosiy g‘oyasi
+
+Har bir bola uchun noyob to‘lov identifikatori bo‘ladi.
+
+Ota-ona to‘lov qilganda:
+
+Payment ID → tizim → bola → to‘garak → oy
+
+tizim avtomatik moslashtiradi.
+
+2. Payment ID generatsiya modeli
+
+Har bir bola ro‘yxatga olinganda tizim yaratadi.
+
+Misol format:
+
+DMTT-32-00458
+
+strukturasi:
+
+DMTT   → tizim prefiksi
+32     → bog‘cha ID
+00458  → bola ID
+
+yoki xavfsizroq variant:
+
+KDG9F4X2
+3. Payment ID qayerda saqlanadi
+
+jadval:
+
+children
+
+field:
+
+payment_code
+
+misol:
+
+payment_code = KDG9F4X2
+
+ota-ona aynan shu kod bilan to‘laydi.
+
+4. To‘lov jarayoni (Real flow)
+
+1️⃣ ota-ona botga kiradi
+
+💳 To‘lov
+
+2️⃣ bot ko‘rsatadi
+
+To‘lov ID:
+
+KDG9F4X2
+
+3️⃣ ota-ona to‘laydi
+
+orqali:
+
+Click
+
+Payme
+
+Paynet
+
+4️⃣ to‘lov provider webhook yuboradi
+
+POST /payment/webhook
+
+5️⃣ tizim payment_code orqali bolani topadi
+
+6️⃣ payment jadvaliga yozadi
+
+5. Webhook arxitekturasi
+
+Server endpoint:
+
+POST /api/payment/provider
+
+payload misol:
+
+{
+ "provider": "click",
+ "payment_code": "KDG9F4X2",
+ "amount": 60000,
+ "transaction_id": "983458345",
+ "status": "success"
+}
+6. Tizim nima qiladi
+
+Algoritm:
+
+find child by payment_code
+↓
+find active club enrollment
+↓
+create payment record
+↓
+mark as paid
+↓
+notify parent
+7. Database yozuvi
+
+payments jadvali:
+
+id
+child_id
+club_id
+month
+amount
+status
+transaction_id
+provider
+
+status:
+
+paid
+pending
+failed
+8. Qarzdorlik logikasi
+
+Har oy boshida cron job ishlaydi.
+
+algoritm:
+
+for each enrollment
+if payment not found
+create pending payment
+
+natija:
+
+qarzdorlik ko‘rinadi
+9. Parent bot notification
+
+agar qarz bo‘lsa:
+
+⚠️ Farzandingiz uchun to‘lov mavjud
+
+Robototexnika
+Mart oyi
+
+60 000 so‘m
+10. Director panel
+
+Direktor ko‘radi:
+
+| Bola | To‘garak | Oy | Status |
+
+status:
+
+paid
+debt
+11. MMTB monitoring
+
+siz ko‘rasiz:
+
+| Bog‘cha | To‘langan | Qarzdor |
+
+misol:
+
+25 000 000 so‘m
+12. Fraud himoya
+
+AI tekshiradi:
+
+misol:
+
+to‘lov kelgan
+lekin enrollment yo‘q
+
+yoki:
+
+amount noto‘g‘ri
+
+AI log yozadi.
+
+13. Eng katta xato (ko‘p tizimlarda)
+
+Ko‘pchilik:
+
+har to‘garakka alohida payment
+
+qiladi.
+
+Bu xato.
+
+To‘g‘ri model:
+
+child → monthly payment
+14. Real hisob
+
+Siz aytgansiz:
+
+32 bog‘cha
+5760 bola
+
+agar 20% qatnashsa:
+
+1152 bola
+
+agar o‘rtacha:
+
+60 000 so‘m
+
+oylik aylanish:
+
+69 000 000 so‘m
+15. Bu tizimni keyin kengaytirish
+
+keyinchalik:
+
+QR payment
+invoice
+autopayment
+
+qo‘shish mumkin.
+
+16. Juda muhim maslahat
+
+Payment tizimida 3 ta qatlam bo‘lishi kerak:
+
+payments
+transactions
+audit_logs
+
+shunda hech qachon pul yo‘qolmaydi.
+
+17. Siz qilayotgan loyiha aslida
+
+oddiy platforma emas.
+
+Bu:
+
+GovTech + EdTech + FinTech
+
+kombinatsiyasi.
+
+Shuning uchun to‘g‘ri qurilsa juda katta loyiha bo‘lishi mumkin.
+
+Agar xohlasangiz keyingi bosqichda men sizga eng kuchli qismni chizib beraman:
+
+SMARTDMTT SYSTEM ARCHITECTURE (enterprise level)
+
+unda:
+
+microservice diagram
+
+API gateway
+
+bot server
+
+AI analysis engine
+
+payment processor
+
+monitoring system
+
+bo‘ladi.
+
+Bu sizni professional darajadagi platformaga olib chiqadi.
+
+mayli
+
+Endi SmartDMTT platformasining to‘liq SYSTEM ARCHITECTURE sini chizamiz. Bu daraja odatda startup yoki enterprise tizimlar qurishda ishlatiladi. Maqsad — tizim keyinchalik 100 ta tuman yoki undan ko‘p foydalanuvchi bo‘lsa ham ishlay olishi.
+
+1. Umumiy tizim tuzilishi
+
+Platforma 6 asosiy qismdan iborat bo‘ladi:
+
+Client Layer
+   ↓
+API Gateway
+   ↓
+Application Services
+   ↓
+Database Layer
+   ↓
+Payment Integration
+   ↓
+AI Analytics
+2. Client Layer (foydalanuvchi interfeysi)
+
+Bu yerda foydalanuvchilar tizimga kiradi.
+
+Web App
+
+foydalanuvchilar:
+
+MMTB admin
+
+direktor
+
+o‘qituvchi
+
+accountant
+
+texnologiya:
+
+React / Next.js
+Telegram Bot
+
+ota-onalar uchun.
+
+funksiyalar:
+
+to‘garak ko‘rish
+davomat
+to‘lov
+bildirishnoma
+
+bot ishlaydi:
+
+Telegram Bot API
+3. API Gateway
+
+Barcha so‘rovlar shu joydan o‘tadi.
+
+API Gateway
+
+vazifasi:
+
+authentication
+rate limit
+routing
+logging
+
+misol endpointlar:
+
+/auth
+/children
+/clubs
+/attendance
+/payments
+/reports
+4. Core Services (backend)
+
+Backend bir nechta xizmatga bo‘linadi.
+
+1️⃣ Auth Service
+
+foydalanuvchi login.
+
+funksiyalar:
+
+login
+jwt token
+role check
+2️⃣ Kindergarten Service
+
+bog‘chalar boshqaruvi.
+
+create kindergarten
+assign director
+statistics
+3️⃣ Children Service
+
+bolalar registry.
+
+add child
+update child
+parent link
+4️⃣ Clubs Service
+
+to‘garaklar.
+
+create club
+enroll child
+capacity control
+5️⃣ Attendance Service
+
+davomat.
+
+mark attendance
+attendance report
+6️⃣ Payment Service
+
+to‘lovlar.
+
+create payment
+webhook processing
+debt tracking
+
+integratsiya:
+
+Click
+
+Payme
+
+Paynet
+
+7️⃣ Notification Service
+
+xabarlar.
+
+telegram
+sms
+in-app
+8️⃣ AI Analysis Service
+
+tahlil.
+
+tekshiradi:
+
+attendance anomalies
+payment risks
+club demand
+5. Database Layer
+
+Asosiy baza.
+
+tavsiya:
+
+PostgreSQL
+
+jadvallar:
+
+users
+children
+parents
+kindergartens
+clubs
+attendance
+payments
+transactions
+6. Cache Layer
+
+tez ishlashi uchun.
+
+Redis
+
+foydasi:
+
+session
+frequent queries
+dashboard stats
+7. Queue System
+
+ba’zi ishlar fon rejimida ishlaydi.
+
+Message Queue
+
+misol:
+
+payment webhook
+notifications
+AI analysis
+
+tavsiya:
+
+RabbitMQ
+8. File Storage
+
+fayllar uchun.
+
+misol:
+
+student documents
+reports
+exports
+
+variantlar:
+
+S3 storage
+local storage
+9. Monitoring
+
+server monitoring.
+
+tavsiya:
+
+Prometheus
+Grafana
+
+ko‘rsatadi:
+
+CPU
+requests
+errors
+payments
+10. Security
+
+platforma uchun juda muhim.
+
+asosiy himoya:
+
+JWT authentication
+role based access
+rate limiting
+audit logs
+11. Deployment
+
+platformani serverga joylash.
+
+tavsiya:
+
+Docker
+
+server:
+
+VPS
+
+keyin:
+
+CI/CD pipeline
+
+masalan:
+
+GitHub orqali.
+
+12. Platforma ishlash jarayoni
+
+misol:
+
+ota-ona to‘lov qiladi.
+
+parent
+ ↓
+telegram bot
+ ↓
+payment provider
+ ↓
+webhook
+ ↓
+payment service
+ ↓
+database
+ ↓
+notification
+13. Sizning loyiha hajmi
+
+Siz aytdingiz:
+
+32 bog‘cha
+5760 bola
+
+bunday load uchun bu arxitektura:
+
+10x katta tizimni ham ko‘tara oladi
+14. Eng muhim strategik maslahat
+
+Platformani boshida juda murakkab microservice qilib yubormaslik kerak.
+
+Birinchi versiya:
+
+modular monolith
+
+ya’ni:
+
+bitta backend
+lekin modul bo‘linish bilan
+
+keyin kerak bo‘lsa:
+
+microservice
+
+ga o‘tkaziladi.
+
+15. Keyingi eng muhim bosqich
+
+Biz juda katta narsalarni chizdik, lekin bitta strategik savol qolmoqda.
+
+Bu:
+
+ota-onalar platformaga qanday kiradi
+
+variantlar:
+
+1️⃣ Telegram bot
+2️⃣ mobil ilova
+3️⃣ web kabinet
+
+bu qaror butun platforma UX ni o‘zgartiradi.
+
+Agar xohlasangiz keyingi javobimda men sizga 3 ta modelni solishtirib beraman:
+
+Telegram-first
+Mobile-app
+Hybrid system
+
+va qaysi biri sizning tuman uchun eng to‘g‘ri ekanini ko‘rsataman.
+
+mayli
+
+Endi ota-onalar tizimga qanday kirishini 3 ta real model orqali tahlil qilamiz. Bu qaror platformaning foydalanish darajasini, xarajatini va tez tarqalishini belgilaydi.
+
+1. Telegram-First Model
+
+Bu modelda ota-onalar tizimga faqat bot orqali kiradi.
+
+Platforma asoslanadi:
+
+Telegram botiga.
+
+Foydalanish jarayoni
+ota-ona
+   ↓
+Telegram bot
+   ↓
+SmartDMTT backend
+   ↓
+to‘garak / davomat / to‘lov
+Bot menyusi
+👶 Farzandim
+🎨 To‘garaklar
+📅 Davomat
+💳 To‘lovlar
+📊 Hisobot
+Afzalliklari
+
+1️⃣ ota-onalarning 95% da Telegram bor
+2️⃣ ilova o‘rnatish shart emas
+3️⃣ tez tarqaladi
+4️⃣ development oson
+5️⃣ server yuklamasi kichik
+
+Kamchiliklari
+
+UI cheklangan
+
+murakkab analytics ko‘rsatish qiyin
+
+push notification faqat bot orqali
+
+Development tezligi
+
+taxminan:
+
+2–4 hafta
+2. Mobile App Model
+
+Bu modelda ota-onalar alohida mobil ilovadan foydalanadi.
+
+masalan:
+
+Android / iOS app.
+
+Foydalanish jarayoni
+ota-ona
+   ↓
+mobil ilova
+   ↓
+API
+   ↓
+backend
+Afzalliklari
+
+juda yaxshi UI
+
+ko‘proq funksiyalar
+
+push notification
+
+offline imkoniyatlar
+
+Kamchiliklari
+
+1️⃣ ota-ona ilova yuklab olishi kerak
+2️⃣ development qimmat
+3️⃣ App Store / Play Market jarayoni bor
+
+Development vaqti
+3–6 oy
+3. Hybrid Model (eng kuchli)
+
+Bu model 2 ta tizimni birlashtiradi.
+
+Telegram bot
++
+WebApp
+
+ota-ona bot orqali kiradi, lekin murakkab sahifalar webapp ochiladi.
+
+Flow
+ota-ona
+   ↓
+Telegram bot
+   ↓
+WebApp ochiladi
+   ↓
+SmartDMTT platforma
+Misol
+
+to‘garak ro‘yxati:
+
+Bot
+↓
+WebApp sahifa
+↓
+to‘liq UI
+Afzalliklari
+
+1️⃣ Telegram orqali kirish oson
+2️⃣ UI cheklanmaydi
+3️⃣ ilova yuklash shart emas
+4️⃣ development tez
+
+Development vaqti
+1–2 oy
+4. Sizning tuman uchun real baho
+
+Siz aytgansiz:
+
+32 bog‘cha
+5760 bola
+
+ota-onalar uchun eng real model:
+
+Hybrid model
+
+sababi:
+
+Telegram hamma ishlatadi
+
+WebApp orqali qulay interfeys
+
+arzon
+
+tez
+
+5. Hybrid model interfeysi
+Bot
+👶 Farzandim
+🎨 To‘garaklar
+📅 Davomat
+💳 To‘lov
+📢 E'lonlar
+WebApp sahifalar
+Child profile
+Clubs
+Payment history
+Attendance chart
+6. To‘lov UX
+
+ota-ona tugma bosadi:
+
+💳 To‘lov qilish
+
+tizim ochadi:
+
+Click
+
+Payme
+
+Paynet
+
+7. Sizning platforma modeli
+
+Agar qisqa aytsam, siz qurayotgan tizim:
+
+Admin Web Platform
++
+Telegram Parent Platform
++
+Payment System
++
+AI Analytics
+8. Eng muhim strategik savol
+
+Biz deyarli hamma texnik qismini chizdik.
+
+Lekin biznes modeli ham muhim.
+
+Masalan:
+
+platforma ishlaganda pul qanday bo‘linadi?
+
+ota-ona → to‘lov → gaznachilik
+
+keyin:
+
+o‘qituvchi
+bog‘cha
+xizmat
+
+taqsimoti.
+
+Bu model noto‘g‘ri bo‘lsa loyiha ishlamaydi.
+
+Agar xohlasangiz keyingi bosqichda men sizga eng real iqtisodiy modelni hisoblab beraman:
+
+to‘garak narxi
+
+o‘qituvchi ulushi
+
+bog‘cha ulushi
+
+tizim ulushi
+
+Bu sizga loyiha o‘zini oqlaydimi yoki yo‘q degan savolga aniq javob beradi.
+
+mayli
+
+Endi SmartDMTT uchun real iqtisodiy modelni hisoblab chiqamiz. Bu sizga loyiha haqiqatan ishlaydimi yoki yo‘qmi degan savolga aniq javob beradi.
+
+Men hisobni siz aytgan real ma’lumotlar asosida qilaman.
+
+1. Sizning boshlang‘ich ma’lumotlar
+
+Siz aytdingiz:
+
+32 ta bog‘cha
+
+o‘rtacha 180 ta bola
+
+hisob:
+
+32 × 180 = 5760 bola
+2. To‘garakka qatnashish foizi
+
+Davlat bog‘chalarda odatda:
+
+15% – 35%
+
+qatnashadi.
+
+konservativ hisob:
+
+20%
+
+demak:
+
+5760 × 0.20 = 1152 bola
+3. To‘garak narxi
+
+O‘zbekiston davlat bog‘chalarida odatda:
+
+40 000 – 80 000 so‘m
+
+o‘rtacha olamiz:
+
+60 000 so‘m
+4. Oylik aylanish
+1152 bola × 60 000 so‘m
+
+natija:
+
+69 120 000 so‘m
+
+oylik aylanish.
+
+5. Pul taqsimoti modeli
+
+Ko‘p joylarda model shunday ishlaydi.
+
+Variant 1 (eng real)
+50% o‘qituvchi
+30% bog‘cha
+20% tizim / tashkilot
+
+hisob:
+
+Kim	Foiz	Summa
+O‘qituvchi	50%	34 560 000
+Bog‘cha	30%	20 736 000
+Tizim	20%	13 824 000
+6. Sizning platforma ulushi
+
+agar siz:
+
+20%
+
+ulush olsangiz:
+
+oyiga:
+
+13.8 mln so‘m
+7. Yillik hisob
+13.8 mln × 12
+
+natija:
+
+165 888 000 so‘m
+8. Agar qatnashish 30% bo‘lsa
+5760 × 0.30 = 1728 bola
+
+oylik aylanish:
+
+1728 × 60 000
+
+natija:
+
+103 680 000 so‘m
+
+tizim ulushi:
+
+20 736 000 so‘m
+
+oyiga.
+
+9. Real ehtimoliy diapazon
+qatnashish	platforma daromadi
+20%	~14 mln
+25%	~17 mln
+30%	~20 mln
+10. Eng muhim foyda (puldan ham muhim)
+
+Bu tizim:
+
+to‘garaklarni tartibga soladi
+
+davomat nazorat qiladi
+
+korrupsiyani kamaytiradi
+
+MMTB uchun statistikani beradi
+
+Bu rahbariyat uchun juda katta plus.
+
+11. Eng katta xavf
+
+Bunday loyihalarda 3 ta muammo chiqadi.
+
+1️⃣ direktor qarshiligi
+
+ba’zi direktorlar markazlashuvni yoqtirmaydi.
+
+2️⃣ o‘qituvchi qarshiligi
+
+agar ulush kichik bo‘lsa ishlamaydi.
+
+3️⃣ to‘lov tizimi
+
+gaznachilik integratsiyasi qiyin.
+
+12. Siz qilgan eng to‘g‘ri ish
+
+Siz platformani oldin qurib keyin joriy qilmoqchisiz.
+
+Ko‘pchilik:
+
+avval tizim joriy qiladi
+keyin platforma quradi
+
+bu xato.
+
+13. Sizning loyiha aslida nima
+
+Bu oddiy loyiha emas.
+
+Bu:
+
+GovTech
++
+EdTech
++
+FinTech
+
+kombinatsiyasi.
+
+Agar ishlasa siz uni boshqa tumanlarga ham sotishingiz mumkin.
+
+14. Men sizga juda muhim savol bermoqchiman
+
+Sizning loyihangizni 100 baravar kattalashtiradigan bitta g‘oya bor.
+
+Savol:
+
+hozir bog‘chalarda:
+
+rasm
+raqs
+ingliz tili
+
+kabi oddiy to‘garaklar bo‘ladi.
+
+Agar platforma orqali siz tashqi mutaxassislarni ham kiritib yuborsangiz nima bo‘ladi?
+
+misol:
+
+robototexnika
+mental arifmetika
+logoped
+psixolog
+sport
+
+Bu butun tizimni marketplace ga aylantiradi.
+
+Agar xohlasangiz keyingi javobimda men sizga juda katta strategik modelni chizib beraman:
+
+“Bog‘cha xizmatlari marketplace platformasi”
+
+Bu g‘oya sizning loyihangizni 10 baravar kattalashtirishi mumkin.
+
+men ham shuni oylab yurgandim
+
+Bu juda yaxshi belgidir. Demak siz faqat to‘garak tizimi emas, balki tabiiy ravishda bog‘cha xizmatlari ekotizimi haqida o‘ylay boshlagansiz. Ko‘p muvaffaqiyatli platformalar aynan shunday rivojlanadi: avval bitta muammoni hal qiladi, keyin marketplace ga aylanadi. 🚀
+
+Quyida siz o‘ylayotgan g‘oyani aniq modelga aylantirib beraman.
+
+1. Boshlanish: nazorat platformasi
+
+Sizning hozirgi platforma vazifasi:
+
+bog‘cha
+   ↓
+to‘garaklar
+   ↓
+davomat
+   ↓
+to‘lov
+   ↓
+hisobot
+
+Bu nazorat va boshqaruv tizimi.
+
+2. Keyingi bosqich: xizmatlar platformasi
+
+Platformaga tashqi xizmatlar qo‘shiladi.
+
+Misollar:
+
+robototexnika
+mental arifmetika
+logoped
+psixolog
+sport
+ingliz tili
+
+Jarayon:
+
+mutaxassis
+   ↓
+platformaga ro‘yxatdan o‘tadi
+   ↓
+bog‘chalar xizmatni ko‘radi
+   ↓
+to‘garak ochiladi
+   ↓
+ota-onalar yoziladi
+3. Marketplace modeli
+
+Bu aslida ikki tomonlama platforma.
+
+1-tomon
+
+xizmat ko‘rsatuvchilar:
+
+o‘qituvchilar
+
+markazlar
+
+trenerlar
+
+2-tomon
+
+foydalanuvchilar:
+
+ota-onalar
+
+bolalar
+
+bog‘chalar
+
+Platforma esa vositachi.
+
+4. Real misol
+
+Robototexnika markazi platformaga kiradi.
+
+RobotLab
+robototexnika kursi
+narx: 80 000 so‘m
+
+Bog‘cha direktori ko‘radi:
+
+RobotLab xizmat taklif qildi
+
+Direktor tasdiqlaydi.
+
+Ota-ona botda ko‘radi:
+
+Robototexnika
+8 ta joy
+80 000 so‘m
+
+va yoziladi.
+
+5. Pul oqimi
+ota-ona
+   ↓
+to‘lov
+   ↓
+platforma
+   ↓
+taqsimot
+
+Misol:
+
+Kim	Ulush
+mutaxassis	60%
+bog‘cha	25%
+platforma	15%
+6. Nega bu kuchli model
+
+Chunki platforma:
+
+1️⃣ xizmat topadi
+2️⃣ mijoz topadi
+3️⃣ to‘lovni boshqaradi
+
+Bu to‘liq ekotizim.
+
+7. Platforma modullari kengayadi
+
+Yangi modul:
+
+Services
+
+| xizmat | provider | narx |
+
+Providers
+
+| mutaxassis | xizmat turi | reyting |
+
+Booking
+
+| bola | xizmat | sana |
+
+Rating
+
+| ota-ona | xizmat | baho |
+
+8. AI bu yerda ham ishlaydi
+
+AI tahlil qiladi:
+
+qaysi xizmatlar talab yuqori
+
+qaysi bog‘chada talab kam
+
+qaysi o‘qituvchi yaxshi
+
+Misol signal:
+
+Robototexnika xizmatiga talab oshmoqda
+9. Sizning ustunligingiz
+
+Siz allaqachon:
+
+MMTB tizimidasiz
+
+bog‘chalarni bilasiz
+
+iqtisodiy jarayonlarni tushunasiz
+
+Bu juda katta insider advantage.
+
+Ko‘p startupchilar buni bilmaydi.
+
+10. Lekin juda muhim strategiya
+
+Platformani birdan marketplace qilib yubormang.
+
+3 bosqich bo‘lsin:
+
+1-bosqich
+
+nazorat platformasi
+
+to‘garak
+davomat
+to‘lov
+2-bosqich
+
+ichki xizmatlar
+
+bog‘cha o‘qituvchilari
+3-bosqich
+
+marketplace
+
+tashqi mutaxassislar

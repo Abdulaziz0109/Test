@@ -1,0 +1,1245 @@
+SQLite
+
+Development uchun yaxshi.
+
+Ammo production uchun:
+
+PostgreSQL
+
+ga o‘tish kerak.
+
+2️⃣ Payment reconciliation
+
+Webhook kelmasa ham payment yo‘qolmasligi kerak.
+
+Shuning uchun:
+
+cron reconciliation job
+
+kerak bo‘ladi.
+
+2. Frontend uchun juda muhim ogohlantirish
+
+Gemini frontendni yozayotgan bo‘lsa eng katta xato odatda shu yerda qilinadi.
+
+Frontendni role-based architecture bilan qurish kerak.
+
+Aks holda:
+
+component hell
+
+boshlanadi.
+
+To‘g‘ri frontend struktura
+frontend/
+ ├ api
+ ├ components
+ ├ pages
+ ├ tabs
+ ├ hooks
+ ├ contexts
+ ├ services
+ ├ utils
+Tabs struktura
+
+sizda hozir:
+
+HomeTab
+TeacherTab
+AdminTab
+ChildrenTab
+ClubsTab
+PaymentTab
+MapTab
+ProfileTab
+BoshliqTab
+IqtisodchiTab
+
+Bu yaxshi.
+
+Lekin quyidagi qoida bo‘lishi kerak:
+
+Tabs = UI
+Pages = Logic
+Components = Reusable
+3. Gemini ga aytish kerak bo‘lgan 10 ta muhim ko‘rsatma
+
+Agar xohlasangiz shu ro‘yxatni to‘g‘ridan to‘g‘ri unga yuborishingiz mumkin.
+
+1
+
+Frontend role-based navigation bilan ishlasin.
+
+NAV_BY_ROLE
+
+backend rolelariga mos bo‘lsin.
+
+2
+
+AppContext faqat auth uchun ishlatiladi
+
+AppContext ichida:
+
+user
+token
+role
+lang
+phase
+
+bo‘lishi kerak.
+
+3
+
+Telegram login avtomatik bo‘lsin.
+
+window.Telegram.WebApp.initData
+4
+
+Har sahifa API service layer orqali ishlasin.
+
+Masalan:
+
+services/childrenApi.js
+services/paymentsApi.js
+services/attendanceApi.js
+5
+
+Frontend optimistic updates ishlatsin.
+
+Davomat bosilganda:
+
+UI darhol o‘zgaradi
+6
+
+Map sahifasi lazy loaded bo‘lsin.
+
+7
+
+Charts uchun
+
+Recharts
+
+ishlatish yaxshi.
+
+8
+
+Har sahifada loading skeleton bo‘lsin.
+
+9
+
+Global error handler bo‘lsin.
+
+10
+
+Frontend mobile first bo‘lsin.
+
+Chunki asosiy foydalanuvchilar:
+
+tarbiyachi
+ota-ona
+direktor
+
+telefon ishlatadi.
+
+4. Gemini qilishi mumkin bo‘lgan eng katta xato
+
+Men juda ko‘p AI yozgan frontendlarni ko‘rganman.
+
+Eng katta xato:
+
+API call → component ichida
+
+bo‘ladi.
+
+To‘g‘risi:
+
+component
+  ↓
+hook
+  ↓
+service
+  ↓
+api
+5. Men senga juda muhim maslahat beraman
+
+Agar Gemini frontend yozayotgan bo‘lsa, unga bitta vazifa ber:
+
+Figma level UI emas
+Functional admin panel
+
+ya'ni:
+
+logic > design
+
+
+
+
+SQLite
+
+Development uchun yaxshi.
+
+Ammo production uchun:
+
+PostgreSQL
+
+ga o‘tish kerak.
+
+2️⃣ Payment reconciliation
+
+Webhook kelmasa ham payment yo‘qolmasligi kerak.
+
+Shuning uchun:
+
+cron reconciliation job
+
+kerak bo‘ladi.
+
+2. Frontend uchun juda muhim ogohlantirish
+
+Gemini frontendni yozayotgan bo‘lsa eng katta xato odatda shu yerda qilinadi.
+
+Frontendni role-based architecture bilan qurish kerak.
+
+Aks holda:
+
+component hell
+
+boshlanadi.
+
+To‘g‘ri frontend struktura
+frontend/
+ ├ api
+ ├ components
+ ├ pages
+ ├ tabs
+ ├ hooks
+ ├ contexts
+ ├ services
+ ├ utils
+Tabs struktura
+
+sizda hozir:
+
+HomeTab
+TeacherTab
+AdminTab
+ChildrenTab
+ClubsTab
+PaymentTab
+MapTab
+ProfileTab
+BoshliqTab
+IqtisodchiTab
+
+Bu yaxshi.
+
+Lekin quyidagi qoida bo‘lishi kerak:
+
+Tabs = UI
+Pages = Logic
+Components = Reusable
+3. Gemini ga aytish kerak bo‘lgan 10 ta muhim ko‘rsatma
+
+Agar xohlasangiz shu ro‘yxatni to‘g‘ridan to‘g‘ri unga yuborishingiz mumkin.
+
+1
+
+Frontend role-based navigation bilan ishlasin.
+
+NAV_BY_ROLE
+
+backend rolelariga mos bo‘lsin.
+
+2
+
+AppContext faqat auth uchun ishlatiladi
+
+AppContext ichida:
+
+user
+token
+role
+lang
+phase
+
+bo‘lishi kerak.
+
+3
+
+Telegram login avtomatik bo‘lsin.
+
+window.Telegram.WebApp.initData
+4
+
+Har sahifa API service layer orqali ishlasin.
+
+Masalan:
+
+services/childrenApi.js
+services/paymentsApi.js
+services/attendanceApi.js
+5
+
+Frontend optimistic updates ishlatsin.
+
+Davomat bosilganda:
+
+UI darhol o‘zgaradi
+6
+
+Map sahifasi lazy loaded bo‘lsin.
+
+7
+
+Charts uchun
+
+Recharts
+
+ishlatish yaxshi.
+
+8
+
+Har sahifada loading skeleton bo‘lsin.
+
+9
+
+Global error handler bo‘lsin.
+
+10
+
+Frontend mobile first bo‘lsin.
+
+Chunki asosiy foydalanuvchilar:
+
+tarbiyachi
+ota-ona
+direktor
+
+telefon ishlatadi.
+
+4. Gemini qilishi mumkin bo‘lgan eng katta xato
+
+Men juda ko‘p AI yozgan frontendlarni ko‘rganman.
+
+Eng katta xato:
+
+API call → component ichida
+
+bo‘ladi.
+
+To‘g‘risi:
+
+component
+  ↓
+hook
+  ↓
+service
+  ↓
+api
+5. Men senga juda muhim maslahat beraman
+
+Agar Gemini frontend yozayotgan bo‘lsa, unga bitta vazifa ber:
+
+Figma level UI emas
+Functional admin panel
+
+ya'ni:
+
+logic > design
+
+
+You are a senior full-stack architect.
+Design and implement a scalable **Kindergarten Management Platform** with Telegram integration.
+
+The system consists of three parts:
+
+1. FastAPI backend
+2. React WebApp frontend
+3. Telegram bot (aiogram)
+
+Use clean architecture and production-ready structure.
+
+---
+
+GENERAL PLATFORM DESCRIPTION
+
+The platform manages:
+
+• kindergartens
+• children
+• teachers
+• attendance
+• clubs (extra activities)
+• payments
+• analytics
+• map of kindergartens
+
+Users interact through:
+
+1. Telegram bot (fast operations)
+2. WebApp (main interface)
+3. Admin web panel (analytics and management)
+
+---
+
+TECH STACK
+
+Backend:
+FastAPI
+Tortoise ORM
+PostgreSQL
+Pydantic
+JWT auth
+
+Frontend:
+React
+Vite
+React Router
+React Query
+Context API
+TailwindCSS
+Recharts
+Leaflet Map
+
+Bot:
+aiogram
+
+---
+
+USER ROLES
+
+The system must support multiple roles:
+
+parent
+teacher
+director
+admin
+boshliq (regional manager)
+iqtisodchi (finance manager)
+
+Users may have multiple roles.
+
+Example:
+admin,boshliq,iqtisodchi,director
+
+Role permissions must be validated both in backend and frontend.
+
+---
+
+BACKEND STRUCTURE
+
+Use modular architecture.
+
+backend/
+api/
+models/
+services/
+schemas/
+routers/
+core/
+utils/
+
+Main modules:
+
+auth
+children
+attendance
+clubs
+payments
+analytics
+kindergartens
+reports
+
+---
+
+PAYMENT ARCHITECTURE
+
+Implement unified payment processing.
+
+Use a single webhook system:
+
+/webhook/{provider}
+
+Supported providers:
+
+click
+payme
+paynet
+
+Each payment must create a transaction record.
+
+Transaction model fields:
+
+provider
+payload
+status
+created_at
+
+Children must have unique payment_code used by parents to pay.
+
+Payment flow:
+
+parent → payment provider → webhook → backend → payment record
+
+---
+
+ATTENDANCE SYSTEM
+
+Teachers mark attendance for clubs.
+
+Endpoints:
+
+POST /attendance/bulk
+GET /attendance/club/{id}/today
+GET /attendance/club/{id}/weekly
+
+Teachers can mark multiple children at once.
+
+---
+
+FRONTEND ARCHITECTURE
+
+Use role-based navigation.
+
+Example navigation config:
+
+NAV_BY_ROLE = {
+parent: ["home","children","clubs","payment","profile"],
+teacher: ["home","teacher","children","attendance"],
+director: ["home","children","teachers","payments","analytics"],
+boshliq: ["home","map","analytics","reports"],
+iqtisodchi: ["home","payments","debtors","reports"]
+}
+
+Frontend folder structure:
+
+src/
+
+api/
+services/
+hooks/
+contexts/
+components/
+pages/
+tabs/
+utils/
+config/
+
+All API calls must go through service layer.
+
+Component → Hook → Service → API
+
+Never fetch directly inside UI components.
+
+---
+
+MAP SYSTEM
+
+Display kindergarten locations.
+
+Use Leaflet.
+
+Map markers represent kindergartens.
+
+Clicking marker shows:
+
+name
+director
+number_of_children
+number_of_clubs
+
+---
+
+TELEGRAM INTEGRATION
+
+WebApp must support Telegram auto login.
+
+Use:
+
+Telegram.WebApp.initData
+
+Send initData to backend endpoint:
+
+POST /auth/telegram
+
+Return JWT token.
+
+---
+
+DASHBOARD ANALYTICS
+
+Dashboard should include:
+
+today attendance
+payment statistics
+most active clubs
+debtors
+monthly charts
+
+Use Recharts.
+
+---
+
+UI RULES
+
+Mobile-first design.
+
+Fast interactions.
+
+Teacher attendance marking must require minimal taps.
+
+Use skeleton loaders for API calls.
+
+---
+
+GOAL
+
+Build a scalable EdTech + FinTech + GovTech platform for managing kindergartens and extra clubs.
+
+The system must support thousands of users and hundreds of kindergartens.
+
+Produce clean, maintainable, modular code.
+
+
+
+1. Platforma umumiy arxitekturasi
+
+Sizning tizim 5 ta qatlamdan iborat bo‘ladi:
+
+Telegram Bot
+      │
+      │
+React WebApp
+      │
+      │
+FastAPI Backend
+      │
+      │
+Database
+      │
+      │
+Payment Providers
+2. Foydalanuvchi rollari
+
+Platformada 6 ta rol bor.
+
+Rol	Vazifa
+parent	ota-ona
+teacher	tarbiyachi
+director	bog‘cha direktori
+admin	tizim admin
+boshliq	hududiy rahbar
+iqtisodchi	moliya nazorati
+
+Bir userda bir nechta rol bo‘lishi mumkin.
+
+Masalan:
+
+admin,boshliq,iqtisodchi
+3. Telegram Bot menyu logikasi
+
+Bot tezkor operatsiyalar uchun ishlaydi.
+
+Parent menyusi
+👨‍👩‍👧 Farzandlarim
+📚 To‘garaklar
+💰 To‘lovlar
+📊 Davomat
+📩 Shikoyat
+⚙️ Sozlamalar
+Farzandlarim
+
+ko‘rsatadi:
+
+bola ismi
+bog‘cha
+guruh
+to‘garaklar
+To‘garaklar
+mavjud to‘garaklar
+narxi
+jadval
+
+ota-ona yozadi.
+
+To‘lovlar
+qarzlar
+to‘langanlar
+to‘lash tugmasi
+Davomat
+bugungi davomat
+haftalik statistika
+Teacher menyusi
+👶 Bolalar
+📊 Davomat
+📚 To‘garaklar
+📈 Statistika
+⚙️ Sozlamalar
+Davomat
+
+teacher:
+
+to‘garak tanlaydi
+
+↓
+
+bolalar ro‘yxati
+
+↓
+
+present / absent
+Director menyusi
+👶 Bolalar
+👩‍🏫 Tarbiyachilar
+📚 To‘garaklar
+💰 To‘lovlar
+📊 Statistika
+📢 E'lon
+Boshliq menyusi
+🗺 Xarita
+🏫 Bog‘chalar
+📊 Statistika
+📑 Hisobotlar
+⚠️ Shikoyatlar
+Iqtisodchi menyusi
+💰 To‘lovlar
+📉 Qarzdorlar
+📊 Statistikalar
+📑 Hisobotlar
+4. WebApp tablari
+
+WebApp asosiy interfeys.
+
+Home
+Children
+Clubs
+Attendance
+Payments
+Map
+Analytics
+Profile
+Home
+
+dashboard:
+
+bugungi davomat
+to‘lovlar
+ogohlantirishlar
+Children
+bola ro‘yxati
+profil
+to‘garaklar
+to‘lovlar
+davomat
+Clubs
+to‘garaklar
+jadval
+narx
+trener
+Attendance
+
+teacher uchun:
+
+to‘garak tanlash
+bolalar
+toggle present
+Payments
+qarzlar
+to‘lov tarixi
+to‘lash
+Map
+
+xarita:
+
+bog‘cha marker
+
+marker bosilganda:
+
+nomi
+direktor
+bolalar soni
+to‘garaklar
+Analytics
+
+statistika:
+
+attendance chart
+payments chart
+clubs popularity
+5. Payment tizimi
+
+Payment flow:
+
+ota-ona
+↓
+Click / Payme / Paynet
+↓
+webhook
+↓
+backend
+↓
+payment record
+
+Har bola uchun:
+
+payment_code
+
+bo‘ladi.
+
+Masalan:
+
+KID-A4F9C2
+
+Ota-ona shu kod orqali to‘laydi.
+
+6. Attendance tizimi
+
+Teacher:
+
+club tanlaydi
+
+↓
+
+bolalar ro‘yxati
+
+↓
+
+present / absent
+
+↓
+
+bulk API
+7. Database asosiy jadvallari
+
+Asosiy jadval struktura:
+
+users
+roles
+kindergartens
+children
+teachers
+clubs
+enrollments
+attendance
+payments
+transactions
+complaints
+observations
+reports
+devices
+waiting_list
+8. AI modul
+
+AI yordamchi quyidagilarni qiladi:
+
+qarzdorlarni aniqlaydi
+davomat muammosi
+anomalies
+tavsiyalar
+9. Xavfsizlik
+
+Auth:
+
+JWT token
+
+Har endpoint:
+
+role tekshiradi
+10. Platforma kengayishi
+
+Kelajakda qo‘shiladi:
+
+SMS xabarlar
+push notification
+mobile app
+Muhim fikr
+
+Siz hozir aslida quyidagini qurayapsiz:
+
+Kindergarten ERP
++
+Clubs Marketplace
++
+Payment System
+
+Bu katta platforma.
+
+Agar xohlasangiz keyingi bosqichda men sizga yana bir juda muhim narsani chizib beraman:
+
+butun tizim uchun ideal DATABASE model (30+ jadval bilan).
+
+Bu bo‘lmasa katta tizimlar keyinchalik parchalanib ketadi.
+
+mayli
+
+Endi eng muhim qismga kelamiz — database arxitekturasi.
+Katta platformalar (ERP / marketplace / fintech) aynan database modeli to‘g‘ri qurilganida barqaror ishlaydi. Agar noto‘g‘ri qurilsa, keyin butun backendni qayta yozishga to‘g‘ri keladi.
+
+Quyida sizning platformangiz uchun ideal relational model beraman.
+
+1. Users (foydalanuvchilar)
+
+Bu barcha rollar uchun asosiy jadval.
+
+users
+-----
+id (PK)
+full_name
+phone
+telegram_id
+password_hash
+language
+is_active
+created_at
+2. Roles
+
+Bir userda bir nechta rol bo‘lishi mumkin.
+
+roles
+-----
+id
+name
+
+Masalan:
+
+parent
+
+teacher
+
+director
+
+admin
+
+boshliq
+
+iqtisodchi
+
+3. UserRoles (many-to-many)
+user_roles
+----------
+id
+user_id
+role_id
+
+Misol:
+
+user_id = 1
+roles = admin,boshliq,iqtisodchi
+4. Kindergartens
+
+Bog‘chalar jadvali.
+
+kindergartens
+-------------
+id
+name
+region
+district
+address
+latitude
+longitude
+director_id
+created_at
+5. Groups
+
+Bog‘chadagi guruhlar.
+
+groups
+------
+id
+kindergarten_id
+name
+age_from
+age_to
+teacher_id
+6. Children
+
+Bolalar jadvali.
+
+children
+--------
+id
+full_name
+birth_date
+gender
+parent_id
+kindergarten_id
+group_id
+payment_code
+created_at
+
+payment_code — to‘lov uchun ishlatiladi.
+
+Masalan:
+
+KID-A4F9C2
+7. Teachers
+
+Tarbiyachilar.
+
+teachers
+--------
+id
+user_id
+kindergarten_id
+specialization
+8. Clubs (to‘garaklar)
+clubs
+-----
+id
+name
+description
+price
+teacher_id
+kindergarten_id
+schedule_days
+schedule_time
+9. Enrollments (bola → to‘garak)
+enrollments
+-----------
+id
+child_id
+club_id
+start_date
+status
+
+status:
+
+active
+
+stopped
+
+10. Attendance
+
+Davomat.
+
+attendance
+----------
+id
+child_id
+club_id
+date
+status
+marked_by
+created_at
+
+status:
+
+present
+absent
+late
+11. Payments
+
+To‘lov yozuvlari.
+
+payments
+--------
+id
+child_id
+club_id
+amount
+status
+due_date
+created_at
+
+status:
+
+pending
+paid
+cancelled
+12. Transactions
+
+To‘lov provider webhooklari.
+
+transactions
+------------
+id
+provider
+payment_id
+external_id
+payload
+status
+created_at
+
+provider:
+
+click
+payme
+paynet
+13. Complaints
+
+Shikoyatlar.
+
+complaints
+----------
+id
+user_id
+kindergarten_id
+message
+status
+created_at
+
+status:
+
+new
+reviewed
+resolved
+14. Observations
+
+Nazorat tekshiruvlari.
+
+observations
+------------
+id
+inspector_id
+kindergarten_id
+notes
+rating
+created_at
+15. Reports
+
+Hisobotlar.
+
+reports
+-------
+id
+kindergarten_id
+type
+data
+created_at
+
+type:
+
+attendance
+payments
+clubs
+16. Devices
+
+Telegram bot qurilmalari.
+
+devices
+-------
+id
+user_id
+telegram_id
+platform
+created_at
+17. Waiting list
+
+Navbat tizimi.
+
+waiting_list
+------------
+id
+child_name
+parent_name
+phone
+kindergarten_id
+status
+created_at
+18. Notifications
+
+Bildirishnomalar.
+
+notifications
+-------------
+id
+user_id
+title
+message
+is_read
+created_at
+19. AI Logs
+
+AI yordamchi faoliyati.
+
+ai_logs
+-------
+id
+user_id
+action
+result
+created_at
+20. Audit Logs (juda muhim)
+
+Kim nima qilganini yozadi.
+
+audit_logs
+----------
+id
+user_id
+action
+entity
+entity_id
+created_at
+21. Marketplace jadvallari (kelajak)
+
+Agar siz to‘garak marketplace qilmoqchi bo‘lsangiz.
+
+ServiceProviders
+service_providers
+-----------------
+id
+name
+contact_phone
+description
+ServiceOfferings
+service_offerings
+-----------------
+id
+provider_id
+name
+description
+price
+ServiceAgreements
+
+Bog‘cha bilan shartnoma.
+
+service_agreements
+------------------
+id
+provider_id
+kindergarten_id
+start_date
+status
+22. Database diagram (soddalashtirilgan)
+users
+  │
+  ├── user_roles
+  │
+  ├── parents
+  │
+  └── teachers
+
+kindergartens
+  │
+  ├── groups
+  │     │
+  │     └── children
+  │
+  └── clubs
+         │
+         └── enrollments
+
+children
+  │
+  ├── attendance
+  └── payments
+        │
+        └── transactions
+23. Bu database nimani ta'minlaydi
+
+Bu model bilan siz:
+
+✔ 10 000+ foydalanuvchi
+✔ 1 000+ bog‘cha
+✔ 100 000+ bolalar
+✔ millionlab davomat yozuvlari
+
+ni bemalol ishlata olasiz.
+
+Muhim tavsiya
+
+Production uchun PostgreSQL ishlatish kerak.
+
+SQLite faqat development uchun.

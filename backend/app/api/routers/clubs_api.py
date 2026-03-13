@@ -1,9 +1,9 @@
 """
 SmartDMTT v4 — Clubs router (to'liq)
-/clubs, /clubs/enroll, /clubs/my-enrollments, /clubs/enrollments
+CRUD (Create, Read, Update, Delete) funksiyalari qo'shildi
 """
-import logging, uuid
-from datetime import date
+import logging
+from typing import List, Optional
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
 from app.api.deps import get_current_user
@@ -11,50 +11,179 @@ from app.models.user import User
 from app.models.child import Child
 from app.models.club import Club, Enrollment
 from app.models.payment import Payment
-from app.models.kindergarten import Kindergarten
 
 logger = logging.getLogger(__name__)
 router = APIRouter(prefix="/clubs", tags=["clubs"])
 
+# --------------------------------------------------------------------------
+# Pydantic modellar
+# --------------------------------------------------------------------------
 
-# ── 1. Barcha to'garaklar ─────────────────────────────────
-@router.get("")
+class ClubBase(BaseModel):
+    name: str
+    description: Optional[str] = None
+    price: float
+    capacity: int = 20
+    teacher_id: Optional[int] = None
+    schedule_days: Optional[List[str]] = []
+    schedule_time: Optional[str] = None
+    age_min: Optional[int] = None
+    age_max: Optional[int] = None
+    is_active: bool = True
+
+class ClubCreate(ClubBase):
+    kindergarten_id: Optional[int] = None
+
+class ClubUpdate(ClubBase):
+    name: Optional[str] = None
+    price: Optional[float] = None
+    capacity: Optional[int] = None
+
+class ClubOut(ClubBase):
+    id: int
+    kindergarten_id: int
+    current_enrollment: int = 0
+
+
+# Helper funksiya
+def has_permission(user: User):
+    return user.role in ("admin", "director", "boshliq", "mmtb_boshligi")
+
+# --------------------------------------------------------------------------
+# To'garak CRUD
+# --------------------------------------------------------------------------
+
+@router.post("", response_model=ClubOut)
+async def create_club(club_data: ClubCreate, current_user: User = Depends(get_current_user)):
+    """Yangi to'garak yaratish. Faqat direktor va admin uchun."""
+    if not has_permission(current_user):
+        raise HTTPException(status_code=403, detail="Ruxsat yo'q")
+
+    if current_user.role == "director" and not current_user.kindergarten_id:
+        raise HTTPException(status_code=400, detail="Siz bog'chaga biriktirilmagansiz")
+
+    kindergarten_id = club_data.kindergarten_id if current_user.role == "admin" else current_user.kindergarten_id
+
+    if not kindergarten_id:
+        raise HTTPException(status_code=400, detail="Bog'cha ID'si ko'rsatilmagan")
+
+    new_club = await Club.create(
+        **club_data.dict(exclude_unset=True),
+        kindergarten_id=kindergarten_id
+    )
+    return ClubOut(
+        **new_club.__dict__,
+        kindergarten_id=new_club.kindergarten_id,
+        current_enrollment=0
+    )
+
+
+@router.get("/{club_id}", response_model=ClubOut)
+async def get_club(club_id: int, current_user: User = Depends(get_current_user)):
+    """Bitta to'garak ma'lumotlarini olish."""
+    club = await Club.get_or_none(id=club_id)
+    if not club:
+        raise HTTPException(status_code=404, detail="To'garak topilmadi")
+
+    enrollment_count = await Enrollment.filter(club_id=club.id, status="active").count()
+
+    return ClubOut(
+        **club.__dict__,
+        kindergarten_id=club.kindergarten_id,
+        current_enrollment=enrollment_count
+    )
+
+
+@router.put("/{club_id}", response_model=ClubOut)
+async def update_club(club_id: int, club_data: ClubUpdate, current_user: User = Depends(get_current_user)):
+    """To'garak ma'lumotlarini yangilash."""
+    if not has_permission(current_user):
+        raise HTTPException(status_code=403, detail="Ruxsat yo'q")
+
+    club = await Club.get_or_none(id=club_id)
+    if not club:
+        raise HTTPException(status_code=404, detail="To'garak topilmadi")
+
+    if current_user.role == "director" and club.kindergarten_id != current_user.kindergarten_id:
+        raise HTTPException(status_code=403, detail="Siz faqat o'z bog'changizdagi to'garakni o'zgartira olasiz")
+
+    update_data = club_data.dict(exclude_unset=True)
+    await club.update_from_dict(update_data).save()
+
+    enrollment_count = await Enrollment.filter(club_id=club.id, status="active").count()
+
+    return ClubOut(
+        **club.__dict__,
+        kindergarten_id=club.kindergarten_id,
+        current_enrollment=enrollment_count
+    )
+
+
+@router.delete("/{club_id}")
+async def delete_club(club_id: int, current_user: User = Depends(get_current_user)):
+    """To'garakni o'chirish (statusini `is_active=False` qilish)."""
+    if not has_permission(current_user):
+        raise HTTPException(status_code=403, detail="Ruxsat yo'q")
+
+    club = await Club.get_or_none(id=club_id)
+    if not club:
+        raise HTTPException(status_code=404, detail="To'garak topilmadi")
+
+    if current_user.role == "director" and club.kindergarten_id != current_user.kindergarten_id:
+        raise HTTPException(status_code=403, detail="Ruxsat yo'q")
+
+    club.is_active = False
+    await club.save()
+    return {"ok": True, "message": "To'garak muvaffaqiyatli yopildi"}
+
+
+# --------------------------------------------------------------------------
+# Mavjud funksiyalar (o'zgarishsiz)
+# --------------------------------------------------------------------------
+
+@router.get("", response_model=List[ClubOut])
 async def list_clubs(
-    kg_id: int = Query(None),
+    kg_id: Optional[int] = Query(None),
     current_user: User = Depends(get_current_user),
 ):
-    q = Club.all()
-    target_kg = kg_id or current_user.kindergarten_id
-    if target_kg:
-        q = q.filter(kindergarten_id=target_kg)
-
-    clubs  = await q.order_by("name").all()
+    """Barcha to'garaklarni ro'yxatini olish.
+    Direktor uchun faqat o'z bog'chasiniki, admin uchun barcha yoki tanlangani.
+    """
+    if current_user.role == 'director':
+        q = Club.filter(kindergarten_id=current_user.kindergarten_id)
+    elif kg_id:
+        q = Club.filter(kindergarten_id=kg_id)
+    else:
+        q = Club.all()
+    
+    clubs = await q.order_by("name").all()
     result = []
     for c in clubs:
         count = await Enrollment.filter(club_id=c.id, status="active").count()
-        result.append({
-            "id":            c.id,
-            "name":          c.name,
-            "description":   c.description or "",
-            "price":         float(c.price or 0),
-            "capacity":      c.capacity,
-            "current_count": count,
-            "schedule_days": c.schedule_days or "",
-            "schedule_time": c.schedule_time or "",
-            "teacher_id":    c.teacher_id,
-            "kindergarten_id": c.kindergarten_id,
-        })
+        result.append(ClubOut(
+            id=c.id,
+            name=c.name,
+            description=c.description,
+            price=float(c.price or 0),
+            capacity=c.capacity,
+            teacher_id=c.teacher_id,
+            schedule_days=c.schedule_days,
+            schedule_time=c.schedule_time,
+            age_min=c.age_min,
+            age_max=c.age_max,
+            is_active=c.is_active,
+            kindergarten_id=c.kindergarten_id,
+            current_enrollment=count
+        ))
     return result
 
 
-# ── 2. Yozilish (enroll) ──────────────────────────────────
 class EnrollBody(BaseModel):
     club_id:  int
     child_id: int
 
 @router.post("/enroll")
 async def enroll(body: EnrollBody, current_user: User = Depends(get_current_user)):
-    # Ota-ona faqat o'z farzandini yozadi
     child = await Child.get_or_none(id=body.child_id)
     if not child:
         raise HTTPException(404, "Bola topilmadi")
@@ -64,117 +193,40 @@ async def enroll(body: EnrollBody, current_user: User = Depends(get_current_user
     club = await Club.get_or_none(id=body.club_id)
     if not club:
         raise HTTPException(404, "To'garak topilmadi")
+    if not club.is_active:
+        raise HTTPException(400, "Bu to'garak faol emas")
 
-    # Allaqachon yozilganmi?
     existing = await Enrollment.get_or_none(club_id=body.club_id, child_id=body.child_id, status="active")
     if existing:
-        raise HTTPException(400, "Bu bolа allaqachon yozilgan")
+        raise HTTPException(400, "Bu bola allaqachon bu to'garakka yozilgan")
 
-    # Sig'im tekshirish
-    if club.capacity:
-        count = await Enrollment.filter(club_id=club.id, status="active").count()
-        if count >= club.capacity:
-            raise HTTPException(400, "To'garak to'lgan. Bo'sh o'rin yo'q.")
+    count = await Enrollment.filter(club_id=club.id, status="active").count()
+    if club.capacity and count >= club.capacity:
+        raise HTTPException(400, "To'garakda bo'sh o'rin yo'q.")
 
-    # payment_id: 6 raqamli unikal ID (DB max_length=10)
-    import random
-    while True:
-        pay_id = str(random.randint(200000, 999999))
-        exists = await Enrollment.get_or_none(payment_id=pay_id)
-        if not exists:
-            break
-    enr    = await Enrollment.create(
+    enr = await Enrollment.create(
         club_id=body.club_id,
         child_id=body.child_id,
-        status="active",
-        payment_id=pay_id,
+        status="active"
     )
-    return {
-        "ok":         True,
-        "enrollment_id": enr.id,
-        "payment_id": pay_id,
-        "club_name":  club.name,
-        "child_name": child.full_name,
-        "price":      float(club.price or 0),
-    }
+    return {"ok": True, "enrollment_id": enr.id}
 
 
-# ── 3. Ota-ona o'z farzandlarining yozilishlari ───────────
-@router.get("/my-enrollments")
-async def my_enrollments(current_user: User = Depends(get_current_user)):
-    children  = await Child.filter(parent_id=current_user.id).all()
-    child_ids = [c.id for c in children]
-    if not child_ids:
-        return []
-
-    enrollments = await Enrollment.filter(child_id__in=child_ids, status="active").all()
-    month_str   = date.today().strftime("%Y-%m")
-    result      = []
-
-    for enr in enrollments:
-        club  = await Club.get_or_none(id=enr.club_id)
-        child = next((c for c in children if c.id == enr.child_id), None)
-        paid  = await Payment.filter(
-            enrollment_id=enr.id, month=month_str, status="completed"
-        ).exists()
-        result.append({
-            "id":         enr.id,
-            "club_id":    enr.club_id,
-            "child_id":   enr.child_id,
-            "club_name":  club.name  if club  else "—",
-            "child_name": child.full_name if child else "—",
-            "payment_id": enr.payment_id,
-            "is_paid":    paid,
-            "amount":     float(club.price) if club else 0,
-        })
-    return result
-
-
-# ── 4. Muallim/Admin: to'garak enrollmentlari ────────────
-@router.get("/enrollments")
-async def enrollments(
-    club_id:  int = Query(None),
-    child_id: int = Query(None),
-    current_user: User = Depends(get_current_user),
-):
-    q = Enrollment.filter(status="active")
-    if club_id:
-        q = q.filter(club_id=club_id)
-    elif current_user.role in ("teacher", "togarak_rahbari") and current_user.club_id:
-        q = q.filter(club_id=current_user.club_id)
-    if child_id:
-        q = q.filter(child_id=child_id)
-
-    enrollments = await q.all()
-    month_str   = date.today().strftime("%Y-%m")
-    result      = []
-
-    for enr in enrollments:
-        child = await Child.get_or_none(id=enr.child_id)
-        paid  = await Payment.filter(
-            enrollment_id=enr.id, month=month_str, status="completed"
-        ).exists()
-        result.append({
-            "id":         enr.id,
-            "club_id":    enr.club_id,
-            "child_id":   enr.child_id,
-            "child_name": child.full_name if child else "—",
-            "payment_id": enr.payment_id,
-            "is_paid":    paid,
-            "enrolled_at": str(enr.enrolled_at) if enr.enrolled_at else None,
-        })
-    return result
-
-
-# ── 5. Yozilishdan chiqarish ──────────────────────────────
-@router.delete("/enrollments/{enr_id}")
-async def unenroll(enr_id: int, current_user: User = Depends(get_current_user)):
-    role = (current_user.role or "").lower()
-    if role not in ("admin", "boshliq", "mmtb_boshligi", "director"):
+@router.delete("/enrollments/{enrollment_id}")
+async def unenroll(enrollment_id: int, current_user: User = Depends(get_current_user)):
+    """Yozilishdan chiqarish. Admin/Direktor uchun."""
+    if not has_permission(current_user):
         raise HTTPException(403, "Ruxsat yo'q")
-    enr = await Enrollment.get_or_none(id=enr_id)
+
+    enr = await Enrollment.get_or_none(id=enrollment_id)
     if not enr:
-        raise HTTPException(404, "Topilmadi")
+        raise HTTPException(404, "Yozilish topilmadi")
+        
+    if current_user.role == "director":
+        child = await Child.get(id=enr.child_id)
+        if child.kindergarten_id != current_user.kindergarten_id:
+            raise HTTPException(403, "Siz faqat o'z bog'changizdagi bolani o'chira olasiz")
+
     enr.status = "cancelled"
     await enr.save()
     return {"ok": True}

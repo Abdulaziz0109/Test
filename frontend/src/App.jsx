@@ -1,22 +1,27 @@
-import { AppProvider, useApp } from './context/AppContext'
-import SplashScreen from './screens/SplashScreen'
-import LoginPage from './screens/LoginPage'
-import MainApp from './screens/MainApp'
-import ErrorBoundary from './components/ErrorBoundary'
 
-function AppInner() {
-  const { phase } = useApp()
-  if (phase === 'splash') return <SplashScreen />
-  if (phase === 'auth') return <LoginPage />
-  return <MainApp />
-}
+import React from 'react';
+import DashboardPage from './screens/DashboardPage';
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { ThemeProvider, createTheme } from '@mui/material/styles';
+import CssBaseline from '@mui/material/CssBaseline';
 
-export default function App() {
+const queryClient = new QueryClient();
+
+const darkTheme = createTheme({
+  palette: {
+    mode: 'dark',
+  },
+});
+
+function App() {
   return (
-    <ErrorBoundary>
-      <AppProvider>
-        <AppInner />
-      </AppProvider>
-    </ErrorBoundary>
-  )
+    <ThemeProvider theme={darkTheme}>
+      <CssBaseline />
+      <QueryClientProvider client={queryClient}>
+        <DashboardPage />
+      </QueryClientProvider>
+    </ThemeProvider>
+  );
 }
+
+export default App;

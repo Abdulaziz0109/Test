@@ -147,7 +147,7 @@ async def enroll(
         raise HTTPException(404, "Farzand topilmadi")
 
     # Ruxsat tekshiruvi: admin yoki ota-ona
-    if current_user.role not in ("admin", "director", "boshliq") and child.parent_id != current_user.id:
+    if current_user.role not in ("admin", "director", "boshliq", "iqtisodchi") and child.parent_id != current_user.id:
         raise HTTPException(403, "Ruxsat yo'q")
 
     # Allaqachon yozilganmi?
@@ -192,7 +192,7 @@ async def add_to_waiting(
     if not child:
         raise HTTPException(404, "Farzand topilmadi")
 
-    if current_user.role not in ("admin", "director", "boshliq") and child.parent_id != current_user.id:
+    if current_user.role not in ("admin", "director", "boshliq", "iqtisodchi") and child.parent_id != current_user.id:
         raise HTTPException(403, "Ruxsat yo'q")
 
     # Allaqachon yozilganmi?
@@ -232,7 +232,7 @@ async def leave_club(
     if not child:
         raise HTTPException(404, "Farzand topilmadi")
 
-    if current_user.role not in ("admin", "director", "boshliq") and child.parent_id != current_user.id:
+    if current_user.role not in ("admin", "director", "boshliq", "iqtisodchi") and child.parent_id != current_user.id:
         raise HTTPException(403, "Ruxsat yo'q")
 
     if enrollment.status != "active":
@@ -281,8 +281,8 @@ async def get_club_enrollments(
     current_user: User = Depends(_get_current_user)
 ):
     """To'garak o'quvchilari ro'yxati (muallim uchun)."""""
-    # Ruxsat: teacher o'z to'garagi, admin/boshliq/director hamma
-    if current_user.role not in ("admin", "boshliq", "director", "mmtb_boshligi"):
+    # Ruxsat: teacher o'z to'garagi, admin/boshliq/director/iqtisodchi hamma
+    if current_user.role not in ("admin", "boshliq", "director", "mmtb_boshligi", "iqtisodchi"):
         if current_user.club_id != club_id:
             raise HTTPException(403, "Ruxsat yo'q")
 
@@ -308,7 +308,7 @@ async def get_club_enrollments(
             "id": enr.id,
             "child_id": child.id,
             "child_name": child.full_name,
-            "birth_year": child.birth_year,
+            "birth_date": child.birth_date,
             "payment_id": enr.payment_id,
             "paid_this_month": paid,
         })

@@ -133,8 +133,8 @@ start_frontend() {
 }
 
 start_ngrok() {
-    if ! command -v ngrok &> /dev/null; then
-        print_warn "ngrok o'rnatilmagan, o'tkazib yuborildi"
+    if ! [ -f "./ngrok" ]; then
+        print_warn "ngrok joriy papkada topilmadi, o'tkazib yuborildi"
         return
     fi
 
@@ -145,11 +145,16 @@ start_ngrok() {
         return
     fi
 
-    nohup ngrok http $BACKEND_PORT \
+    # Authtoken'ni o'rnatish
+    # Bu yerga o'zingizning ngrok authtoken'ingizni qo'ying:
+    # ./ngrok authtoken YOUR_AUTHTOKEN
+
+    nohup ./ngrok http $BACKEND_PORT \
         > "$LOG_DIR/ngrok.log" 2>&1 &
 
     echo $! > "$NGROK_PID"
-    sleep 3
+    print_info "ngrok ishga tushdi, URL kutilmoqda..."
+    sleep 5 # ngrok'ga URL yaratish uchun vaqt beramiz
 
     # ngrok URL ni olish
     NGROK_URL=$(curl -s http://localhost:4040/api/tunnels 2>/dev/null | \
@@ -163,9 +168,10 @@ start_ngrok() {
             print_info ".env yangilandi"
         fi
     else
-        print_warn "ngrok URL aniqlanmadi — http://localhost:4040 da tekshiring"
+        print_err "ngrok URL aniqlanmadi! Log: logs/ngrok.log yoki http://localhost:4040 da tekshiring"
     fi
 }
+
 
 # ─── TO'XTATISH ─────────────────────────────
 stop_service() {
@@ -251,6 +257,18 @@ case "${1:-start}" in
         echo -e "  ${CYAN}To'xtatish: ./run.sh stop${NC}\n"
         ;;
 
+    start_backend)
+        start_backend
+        ;;
+
+    start_bot)
+        start_bot
+        ;;
+    
+    start_ngrok)
+        start_ngrok
+        ;;
+
     stop)
         echo -e "${BOLD}  To'xtatish...${NC}\n"
         stop_service "Backend"  "$BACKEND_PID"
@@ -297,13 +315,16 @@ case "${1:-start}" in
 
     *)
         echo "  Ishlatish:"
-        echo "    ./run.sh start    — Hammasi ishga tushadi"
-        echo "    ./run.sh stop     — Hammasi to'xtaydi"
-        echo "    ./run.sh restart  — Qayta ishga tushadi"
-        echo "    ./run.sh status   — Holat"
-        echo "    ./run.sh logs     — Loglar"
-        echo "    ./run.sh backend  — Faqat backendni restart"
-        echo "    ./run.sh bot      — Faqat botni restart"
+        echo "    ./run.sh start         — Hammasi ishga tushadi"
+        echo "    ./run.sh start_backend — Faqat backendni ishga tushurish"
+        echo "    ./run.sh start_bot     — Faqat botni ishga tushurish"
+        echo "    ./run.sh start_ngrok   — Faqat ngrokni ishga tushurish"
+        echo "    ./run.sh stop          — Hammasi to'xtaydi"
+        echo "    ./run.sh restart       — Qayta ishga tushadi"
+        echo "    ./run.sh status        — Holat"
+        echo "    ./run.sh logs          — Loglar"
+        echo "    ./run.sh backend       — Faqat backendni restart"
+        echo "    ./run.sh bot           — Faqat botni restart"
         echo ""
         ;;
 esac

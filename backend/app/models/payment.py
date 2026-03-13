@@ -1,21 +1,19 @@
-"""
-SmartDMTT v4.0 — To'lov modeli
-Click / Paynet / Payme webhook orqali to'lovlar qayd etiladi.
-"""
-from tortoise import fields
-from tortoise.models import Model
 
+import datetime
+from sqlalchemy import Column, Integer, String, Float, ForeignKey, DateTime
+from sqlalchemy.orm import relationship
+from app.db.base_class import Base
 
-class Payment(Model):
-    id = fields.IntField(pk=True)
-    enrollment_id = fields.IntField()                      # Enrollment ID
-    amount = fields.IntField()                              # To'lov miqdori (tiyin yoki so'm)
-    month = fields.CharField(max_length=7)                  # "2025-03" formatida
-    status = fields.CharField(max_length=20, default="pending")  # pending, completed, failed
-    provider = fields.CharField(max_length=20, null=True)   # click, paynet, payme
-    transaction_id = fields.CharField(max_length=100, null=True)
-    paid_at = fields.DatetimeField(null=True)
-    created_at = fields.DatetimeField(auto_now_add=True)
+class Payment(Base):
+    __tablename__ = "payments"
 
-    class Meta:
-        table = "payments"
+    id = Column(Integer, primary_key=True, index=True)
+    child_id = Column(Integer, ForeignKey("children.id"))
+    amount = Column(Float, nullable=False)
+    status = Column(String, nullable=False) # e.g., 'paid', 'pending', 'failed'
+    method = Column(String) # e.g., 'card', 'cash', 'transfer'
+    transaction_id = Column(String, unique=True, index=True)
+    created_at = Column(DateTime, default=datetime.datetime.utcnow)
+
+    # Relationships
+    child = relationship("Child")

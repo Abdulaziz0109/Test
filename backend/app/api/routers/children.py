@@ -1,6 +1,6 @@
 """
-SmartDMTT v4.0 — Farzandlar API Router
-Davomat, to'lov holati, farzand ma'lumotlari.
+SmartDMTT v4.0 — Farzandlar API Router (Yangilangan)
+birth_date va unique_payment_id maydonlari qo'shildi
 """
 import logging
 from datetime import date, timedelta
@@ -44,7 +44,7 @@ async def _get_current_user(
 
 class ChildCreate(BaseModel):
     full_name: str
-    birth_year: Optional[int] = None
+    birth_date: Optional[date] = None
     place_type: Optional[str] = "state"  # state, private, other
     kindergarten_id: Optional[int] = None
     other_place: Optional[str] = None
@@ -55,7 +55,7 @@ class ChildCreate(BaseModel):
 @router.get("")
 async def get_children(current_user: User = Depends(_get_current_user)):
     """Joriy foydalanuvchi farzandlari."""
-    if current_user.role in ("admin", "director", "boshliq"):
+    if current_user.role in ("admin", "director", "boshliq", "iqtisodchi"):
         children = await Child.all()
     else:
         children = await Child.filter(parent_id=current_user.id).all()
@@ -72,7 +72,8 @@ async def get_children(current_user: User = Depends(_get_current_user)):
         result.append({
             "id": child.id,
             "full_name": child.full_name,
-            "birth_year": child.birth_year,
+            "birth_date": child.birth_date,
+            "unique_payment_id": child.unique_payment_id,
             "parent_id": child.parent_id,
             "place_type": child.place_type,
             "kindergarten_id": child.kindergarten_id,
@@ -89,7 +90,7 @@ async def get_child(child_id: int, current_user: User = Depends(_get_current_use
     if not child:
         raise HTTPException(404, "Farzand topilmadi")
 
-    if current_user.role not in ("admin", "director", "boshliq") and child.parent_id != current_user.id:
+    if current_user.role not in ("admin", "director", "boshliq", "iqtisodchi") and child.parent_id != current_user.id:
         raise HTTPException(403, "Ruxsat yo'q")
 
     enrollments = await Enrollment.filter(child_id=child_id, status="active").all()
@@ -115,7 +116,8 @@ async def get_child(child_id: int, current_user: User = Depends(_get_current_use
     return {
         "id": child.id,
         "full_name": child.full_name,
-        "birth_year": child.birth_year,
+        "birth_date": child.birth_date,
+        "unique_payment_id": child.unique_payment_id,
         "parent_id": child.parent_id,
         "place_type": child.place_type,
         "kindergarten_id": child.kindergarten_id,
@@ -129,9 +131,12 @@ async def create_child(req: ChildCreate, current_user: User = Depends(_get_curre
     """Yangi farzand qo'shish."""
     if current_user.role != "parent":
         raise HTTPException(403, "Faqat ota-ona farzand qo'sha oladi")
+    
+    # TODO: Generate unique_payment_id
+    
     child = await Child.create(
         full_name=req.full_name,
-        birth_year=req.birth_year,
+        birth_date=req.birth_date,
         parent_id=current_user.id,
         place_type=req.place_type or "state",
         kindergarten_id=req.kindergarten_id or current_user.kindergarten_id,
@@ -151,7 +156,7 @@ async def child_attendance(
     if not child:
         raise HTTPException(404, "Farzand topilmadi")
 
-    if current_user.role not in ("admin", "director", "boshliq", "teacher") and child.parent_id != current_user.id:
+    if current_user.role not in ("admin", "director", "boshliq", "teacher", "iqtisodchi") and child.parent_id != current_user.id:
         raise HTTPException(403, "Ruxsat yo'q")
 
     start_date = date.today() - timedelta(weeks=weeks)
@@ -181,7 +186,6 @@ async def child_attendance(
                 "status": r.status,
                 "teacher_confirmed": r.teacher_confirmed,
                 "parent_confirmed": r.parent_confirmed,
-                "excuse_reason": r.excuse_reason,
             }
             for r in records
         ]
@@ -198,7 +202,7 @@ async def child_payments(
     if not child:
         raise HTTPException(404, "Farzand topilmadi")
 
-    if current_user.role not in ("admin", "director", "boshliq") and child.parent_id != current_user.id:
+    if current_user.role not in ("admin", "director", "boshliq", "iqtisodchi") and child.parent_id != current_user.id:
         raise HTTPException(403, "Ruxsat yo'q")
 
     enrollments = await Enrollment.filter(child_id=child_id).all()

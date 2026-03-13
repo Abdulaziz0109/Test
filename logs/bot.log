@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/kindergarten/backend/app/bot/main.py", line 9, in <module>
+    from app.core import config
+  File "/home/user/kindergarten/backend/app/core/config.py", line 5, in <module>
+    from pydantic import AnyHttpUrl, BaseSettings, validator
+  File "/home/user/kindergarten/backend/venv/lib/python3.11/site-packages/pydantic/__init__.py", line 386, in __getattr__
+    return _getattr_migration(attr_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/kindergarten/backend/venv/lib/python3.11/site-packages/pydantic/_migration.py", line 296, in wrapper
+    raise PydanticImportError(
+pydantic.errors.PydanticImportError: `BaseSettings` has been moved to the `pydantic-settings` package. See https://docs.pydantic.dev/2.7/migration/#basesettings-has-moved-to-pydantic-settings for more details.
+
+For further information visit https://errors.pydantic.dev/2.7/u/import-error
